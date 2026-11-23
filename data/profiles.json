@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "profiles": [
+    {
+      "id": "p01",
+      "interests": "",
+      "courses": [],
+      "relevant_faculty_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "p02",
+      "interests": "",
+      "courses": [],
+      "relevant_faculty_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "p03",
+      "interests": "",
+      "courses": [],
+      "relevant_faculty_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "p04",
+      "interests": "",
+      "courses": [],
+      "relevant_faculty_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "p05",
+      "interests": "",
+      "courses": [],
+      "relevant_faculty_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "p06",
+      "interests": "",
+      "courses": [],
+      "relevant_faculty_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "p07",
+      "interests": "",
+      "courses": [],
+      "relevant_faculty_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "p08",
+      "interests": "",
+      "courses": [],
+      "relevant_faculty_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "p09",
+      "interests": "",
+      "courses": [],
+      "relevant_faculty_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "p10",
+      "interests": "",
+      "courses": [],
+      "relevant_faculty_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "p11",
+      "interests": "",
+      "courses": [],
+      "relevant_faculty_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "p12",
+      "interests": "",
+      "courses": [],
+      "relevant_faculty_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "p13",
+      "interests": "",
+      "courses": [],
+      "relevant_faculty_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "p14",
+      "interests": "",
+      "courses": [],
+      "relevant_faculty_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "p15",
+      "interests": "",
+      "courses": [],
+      "relevant_faculty_ids": [],
+      "notes": ""
+    }
+  ]
+}
