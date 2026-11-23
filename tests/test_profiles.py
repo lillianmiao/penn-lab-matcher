@@ -65,7 +65,10 @@ def test_label_count_bounds():
 def test_course_count_and_repeats():
     errors = check(fifteen(courses=["CIS 1210", "CIS 1210"]))
     assert any("repeated courses" in e for e in errors)
-    assert any("1 courses" in e or "has 1" in e for e in check(fifteen(courses=["CIS 1210"])))
+    assert check(fifteen(courses=["CIS 1210"])) == []  # 1 course is allowed
+    assert any("has 0 courses (need 1-6)" in e for e in check(fifteen(courses=[])))
+    seven = ["CIS 1200", "CIS 1210", "CIS 3200", "CIS 4190", "CIS 4500", "CIS 4550", "CIS 4600"]
+    assert any("has 7 courses (need 1-6)" in e for e in validate(fifteen(courses=seven), FACULTY, set(seven)))
 
 
 def test_empty_interests():

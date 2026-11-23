@@ -7,7 +7,7 @@ Usage:
 Checks:
   - exactly 15 profiles with unique ids
   - interests is non-empty text
-  - 2-6 courses, each a real undergrad CIS code from data/courses.json ("CIS 1210" form), no repeats
+  - 1-6 courses, each a real undergrad CIS code from data/courses.json ("CIS 1210" form), no repeats
   - 3-6 relevant_faculty_ids, each a real id from data/faculty.json, no repeats
 Exits 1 and lists every problem if anything fails.
 """
@@ -20,7 +20,7 @@ import sys
 from pathlib import Path
 
 EXPECTED_PROFILES = 15
-COURSES_RANGE = (2, 6)
+COURSES_RANGE = (1, 6)
 LABELS_RANGE = (3, 6)
 FIELDS = {"id", "interests", "courses", "relevant_faculty_ids", "notes"}
 

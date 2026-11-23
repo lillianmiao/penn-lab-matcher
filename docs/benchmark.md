@@ -30,7 +30,7 @@ The set should cover these kinds of student:
 - **Don't copy phrases from any faculty member's research text.** Paraphrase the way a student would. Copied wording would unfairly favor the TF-IDF keyword baseline.
 
 **Writing `courses`**
-- 2–6 undergrad CIS courses from [`data/courses.json`](../data/courses.json), in `"CIS 1210"` form.
+- 1–6 undergrad CIS courses from [`data/courses.json`](../data/courses.json), in `"CIS 1210"` form.
 - The set should be plausible for one student (for example, CIS 1200 → 1210 → 3200 for a junior).
 - Skip non-topical courses (CIS 1901–1962 mini-courses, 1990/3990 Special Topics, 3980/4000/4970/4980 projects and theses) unless the profile needs one.
 
