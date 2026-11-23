@@ -1,0 +1,650 @@
+{
+  "shivani-agarwal": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [],
+    "group_page_url": "https://shivaniagarwal.net/students/",
+    "pages_checked": [
+      "https://shivaniagarwal.net/",
+      "https://shivaniagarwal.net/students/"
+    ],
+    "verified": true
+  },
+  "rajeev-alur": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [],
+    "group_page_url": "https://www.cis.upenn.edu/~alur/",
+    "pages_checked": [
+      "https://www.cis.upenn.edu/~alur/"
+    ],
+    "verified": true
+  },
+  "sebastian-angel-2": {
+    "accepts_undergrads": "unknown",
+    "evidence": [],
+    "group_page_url": null,
+    "pages_checked": [
+      "https://www.cis.upenn.edu/~sga001/"
+    ],
+    "verified": true
+  },
+  "osbert-bastani": {
+    "accepts_undergrads": "unknown",
+    "evidence": [],
+    "group_page_url": null,
+    "pages_checked": [
+      "https://obastani.github.io/"
+    ],
+    "verified": true
+  },
+  "chris-callison-burch": {
+    "accepts_undergrads": "unknown",
+    "evidence": [],
+    "group_page_url": null,
+    "pages_checked": [
+      "https://www.cis.upenn.edu/~ccb/",
+      "https://www.cis.upenn.edu/~ccb/students.html"
+    ],
+    "verified": true
+  },
+  "pranam-chatterjee": {
+    "accepts_undergrads": "yes",
+    "evidence": [
+      {
+        "quote": "Undergraduates",
+        "url": "https://www.chatterjeelab.com/"
+      }
+    ],
+    "group_page_url": "https://www.chatterjeelab.com/",
+    "pages_checked": [
+      "https://www.chatterjeelab.com/",
+      "https://www.chatterjeelab.com"
+    ],
+    "verified": true
+  },
+  "kostas-daniilidis": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [],
+    "group_page_url": "https://www.cis.upenn.edu/~kostas/",
+    "pages_checked": [
+      "http://www.cis.upenn.edu/~kostas/"
+    ],
+    "verified": true
+  },
+  "susan-b-davidson": {
+    "accepts_undergrads": "unknown",
+    "evidence": [],
+    "group_page_url": null,
+    "pages_checked": [
+      "https://www.cis.upenn.edu/~susan"
+    ],
+    "verified": true
+  },
+  "anindya-de": {
+    "accepts_undergrads": "unknown",
+    "evidence": [],
+    "group_page_url": null,
+    "pages_checked": [
+      "https://www.engineering.upenn.edu/~anindyad/"
+    ],
+    "verified": true
+  },
+  "joseph-devietti": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [],
+    "group_page_url": "https://www.cis.upenn.edu/~devietti/",
+    "pages_checked": [
+      "https://www.cis.upenn.edu/~devietti/"
+    ],
+    "verified": true
+  },
+  "eva-dyer": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [],
+    "group_page_url": "https://nerdslab.github.io/people.html",
+    "pages_checked": [
+      "https://nerdslab.github.io/people.html"
+    ],
+    "verified": true
+  },
+  "eric-eaton": {
+    "accepts_undergrads": "yes",
+    "evidence": [
+      {
+        "quote": "Current Penn Undergraduate and Master’s Students",
+        "url": "https://www.engineering.upenn.edu/~eeaton/openpositions.html"
+      }
+    ],
+    "group_page_url": "https://www.engineering.upenn.edu/~eeaton/openpositions.html",
+    "pages_checked": [
+      "https://www.seas.upenn.edu/~eeaton/",
+      "https://www.engineering.upenn.edu/~eeaton/people.html",
+      "https://www.engineering.upenn.edu/~eeaton/openpositions.html",
+      "https://forms.gle/JH343HEnMH3S2xgE9",
+      "https://www.med.upenn.edu/kbjohnsonlab/"
+    ],
+    "verified": true,
+    "page_errors": [
+      "https://forms.gle/JH343HEnMH3S2xgE9: HTTPError: 401 Client Error: Unauthorized for url: https://docs.google.com/forms/d/e/1FAIpQLScDDmlz6eA3JcDHoyxdyjqbVRUXt8Bs58xz05IAfFR1ms-4Hg/viewform?usp=send_for"
+    ]
+  },
+  "thomas-farmer": {
+    "accepts_undergrads": "unknown",
+    "evidence": [],
+    "group_page_url": null,
+    "pages_checked": [
+      "https://www.linkedin.com/in/farmerthomas"
+    ],
+    "verified": true,
+    "error": "https://www.linkedin.com/in/farmerthomas: RobotsDisallowed: https://www.linkedin.com/in/farmerthomas"
+  },
+  "josh-fried": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [],
+    "group_page_url": "https://joshfried.io/",
+    "pages_checked": [
+      "https://joshfried.io/"
+    ],
+    "verified": true
+  },
+  "jean-gallier": {
+    "accepts_undergrads": "unknown",
+    "evidence": [],
+    "group_page_url": null,
+    "pages_checked": [
+      "http://www.cis.upenn.edu/~jean/"
+    ],
+    "verified": true
+  },
+  "jacob-gardner": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [],
+    "group_page_url": "https://jacobrgardner.github.io/",
+    "pages_checked": [
+      "https://jacobrgardner.github.io/"
+    ],
+    "verified": true
+  },
+  "surbhi-goel": {
+    "accepts_undergrads": "yes",
+    "evidence": [
+      {
+        "quote": "Undergraduate Students",
+        "url": "https://www.surbhigoel.com/group"
+      }
+    ],
+    "group_page_url": "https://www.surbhigoel.com/group",
+    "pages_checked": [
+      "https://www.surbhigoel.com/",
+      "http://theory.cis.upenn.edu/",
+      "https://www.surbhigoel.com/group"
+    ],
+    "verified": true
+  },
+  "jiatao-gu": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [
+      {
+        "quote": "Current Members: Undergraduate Student",
+        "url": "https://jiataogu.me/team/"
+      }
+    ],
+    "group_page_url": "https://jiataogu.me/team/",
+    "pages_checked": [
+      "https://jiataogu.me/",
+      "https://jiataogu.me/team"
+    ],
+    "verified": true
+  },
+  "sharath-chandra-guntuku": {
+    "accepts_undergrads": "yes",
+    "evidence": [
+      {
+        "quote": "We have RA positions open for UPenn undergrad and graduate students",
+        "url": "https://csl-lab-upenn.github.io/"
+      }
+    ],
+    "group_page_url": "https://csl-lab-upenn.github.io/",
+    "pages_checked": [
+      "https://www.cis.upenn.edu/~sharathg",
+      "https://csl-lab-upenn.github.io/",
+      "https://sharathg.cis.upenn.edu/lab/"
+    ],
+    "verified": true
+  },
+  "andreas-haeberlen": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [],
+    "group_page_url": "https://haeberlen.cis.upenn.edu/",
+    "pages_checked": [
+      "https://haeberlen.cis.upenn.edu/",
+      "https://haeberlen.cis.upenn.edu/students/",
+      "https://dsl.cis.upenn.edu/"
+    ],
+    "verified": true
+  },
+  "andrew-head": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [],
+    "group_page_url": "https://andrewhead.info/",
+    "pages_checked": [
+      "https://andrewhead.info/"
+    ],
+    "verified": true
+  },
+  "michael-hicks": {
+    "accepts_undergrads": "unknown",
+    "evidence": [],
+    "group_page_url": null,
+    "pages_checked": [
+      "https://mhicks.me/"
+    ],
+    "verified": true
+  },
+  "zachary-ives": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [],
+    "group_page_url": "https://www.cis.upenn.edu/~zives/",
+    "pages_checked": [
+      "https://www.cis.upenn.edu/~zives",
+      "https://db.cis.upenn.edu/",
+      "https://db.cis.upenn.edu/2026/01/22/penn-db-group-wins-cidr-26-best-paper-award/",
+      "https://db.cis.upenn.edu/2026/09/05/penn-db-group-at-vldb-26/"
+    ],
+    "verified": true
+  },
+  "meena-jagadeesan": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [],
+    "group_page_url": "https://mjagadeesan.github.io/",
+    "pages_checked": [
+      "https://mjagadeesan.github.io/"
+    ],
+    "verified": true
+  },
+  "dinesh-jayaraman-2": {
+    "accepts_undergrads": "yes",
+    "evidence": [
+      {
+        "quote": "For prospective masters and undergraduate students",
+        "url": "https://www.engineering.upenn.edu/~dineshj/"
+      },
+      {
+        "quote": "Current Undergraduate Students",
+        "url": "https://penn-pal-lab.github.io/"
+      }
+    ],
+    "group_page_url": "https://www.engineering.upenn.edu/~dineshj/",
+    "pages_checked": [
+      "https://www.seas.upenn.edu/~dineshj/",
+      "https://penn-pal-lab.github.io/",
+      "https://www.engineering.upenn.edu/~dineshj/pennpal/",
+      "https://www.engineering.upenn.edu/~dineshj/pennpal/index.html"
+    ],
+    "verified": true
+  },
+  "kevin-b-johnson": {
+    "accepts_undergrads": "unknown",
+    "evidence": [],
+    "group_page_url": null,
+    "pages_checked": [
+      "https://www.kevinbjohnsonmd.net/"
+    ],
+    "verified": true
+  },
+  "sampath-kannan": {
+    "accepts_undergrads": "unknown",
+    "evidence": [],
+    "group_page_url": null,
+    "pages_checked": [
+      "http://www.cis.upenn.edu/~kannan/"
+    ],
+    "verified": true
+  },
+  "michael-kearns": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [],
+    "group_page_url": "https://www.cis.upenn.edu/~mkearns/",
+    "pages_checked": [
+      "https://www.cis.upenn.edu/~mkearns/"
+    ],
+    "verified": true
+  },
+  "stephen-lane": {
+    "accepts_undergrads": "unknown",
+    "evidence": [],
+    "group_page_url": null,
+    "pages_checked": [
+      "https://www.seas.upenn.edu/~shlane/"
+    ],
+    "verified": true
+  },
+  "benjamin-c-lee": {
+    "accepts_undergrads": "yes",
+    "evidence": [
+      {
+        "quote": "Undergraduate Researchers",
+        "url": "https://www.engineering.upenn.edu/~leebcc/people.html"
+      },
+      {
+        "quote": "Undergraduate research positions are available",
+        "url": "https://www.engineering.upenn.edu/~leebcc/people.html"
+      }
+    ],
+    "group_page_url": "https://www.engineering.upenn.edu/~leebcc/people.html",
+    "pages_checked": [
+      "https://www.seas.upenn.edu/~leebcc/",
+      "https://www.engineering.upenn.edu/~leebcc/people.html"
+    ],
+    "verified": true
+  },
+  "insup-lee": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [],
+    "group_page_url": "https://insuplee.engineering.upenn.edu/group/",
+    "pages_checked": [
+      "https://insuplee.seas.upenn.edu/",
+      "https://insuplee.engineering.upenn.edu/group/"
+    ],
+    "verified": true
+  },
+  "gushu-li": {
+    "accepts_undergrads": "yes",
+    "evidence": [
+      {
+        "quote": "Undergraduate/Master Students:",
+        "url": "https://sites.google.com/view/gushuli/team"
+      }
+    ],
+    "group_page_url": "https://sites.google.com/view/gushuli/team",
+    "pages_checked": [
+      "https://sites.google.com/view/gushuli?pli=1",
+      "https://sites.google.com/view/gushuli/team"
+    ],
+    "verified": true
+  },
+  "lingjie-liu": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [
+      {
+        "quote": "Master, Undergraduate, and Intern Students:",
+        "url": "https://lingjie0206.github.io/"
+      }
+    ],
+    "group_page_url": "https://lingjie0206.github.io/",
+    "pages_checked": [
+      "https://lingjie0206.github.io/"
+    ],
+    "verified": true
+  },
+  "vincent-liu": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [],
+    "group_page_url": "https://vincen.tl/",
+    "pages_checked": [
+      "http://vincen.tl/",
+      "https://dsl.cis.upenn.edu/"
+    ],
+    "verified": true
+  },
+  "boon-thau-loo": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [],
+    "group_page_url": "https://boonloo.cis.upenn.edu/people/",
+    "pages_checked": [
+      "http://www.seas.upenn.edu/~boonloo/",
+      "https://boonloo.cis.upenn.edu/people/"
+    ],
+    "verified": true
+  },
+  "jiayuan-mao": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [
+      {
+        "quote": "To junior PhD/master/undergraduate students",
+        "url": "https://jiayuanm.com/"
+      }
+    ],
+    "group_page_url": "https://jiayuanm.com/",
+    "pages_checked": [
+      "https://jiayuanm.com/",
+      "https://thelabone.org/"
+    ],
+    "verified": true
+  },
+  "ryan-marcus": {
+    "accepts_undergrads": "unknown",
+    "evidence": [],
+    "group_page_url": null,
+    "pages_checked": [
+      "https://rmarcus.info/blog/"
+    ],
+    "verified": true
+  },
+  "danae-metaxa": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [],
+    "group_page_url": "https://metaxa.net/",
+    "pages_checked": [
+      "https://metaxa.net/",
+      "http://hci.stanford.edu/",
+      "https://pennhci.org"
+    ],
+    "verified": true,
+    "page_errors": [
+      "https://pennhci.org: ConnectionError: HTTPSConnectionPool(host='pennhci.org', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host='pennhci.org', "
+    ]
+  },
+  "pratyush-mishra": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [],
+    "group_page_url": "https://pratyush.zip/",
+    "pages_checked": [
+      "https://pratyushmishra.com/"
+    ],
+    "verified": true
+  },
+  "mayur-naik": {
+    "accepts_undergrads": "yes",
+    "evidence": [
+      {
+        "quote": "Undergrad Researchers",
+        "url": "https://www.cis.upenn.edu/~mhnaik/students.html"
+      }
+    ],
+    "group_page_url": "https://www.cis.upenn.edu/~mhnaik/students.html",
+    "pages_checked": [
+      "https://www.cis.upenn.edu/~mhnaik/",
+      "https://www.cis.upenn.edu/~mhnaik/students.html"
+    ],
+    "verified": true
+  },
+  "linh-thi-xuan-phan": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [],
+    "group_page_url": "https://www.cis.upenn.edu/~linhphan/",
+    "pages_checked": [
+      "https://www.cis.upenn.edu/~linhphan/",
+      "http://dsl.cis.upenn.edu/"
+    ],
+    "verified": true
+  },
+  "benjamin-c-pierce": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [],
+    "group_page_url": "http://www.cs.ox.ac.uk/ralf.hinze/WG2.8/",
+    "pages_checked": [
+      "http://www.cis.upenn.edu/~bcpierce/home.html",
+      "http://www.cs.ox.ac.uk/ralf.hinze/WG2.8/"
+    ],
+    "verified": true
+  },
+  "aaron-roth": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [],
+    "group_page_url": "https://www.cis.upenn.edu/~aaroth/",
+    "pages_checked": [
+      "https://www.cis.upenn.edu/~aaroth/",
+      "http://theory.cis.upenn.edu/"
+    ],
+    "verified": true
+  },
+  "swapneel-sheth": {
+    "accepts_undergrads": "unknown",
+    "evidence": [],
+    "group_page_url": null,
+    "pages_checked": [
+      "http://www.cis.upenn.edu/~swapneel/",
+      "http://www.psl.cs.columbia.edu"
+    ],
+    "verified": true,
+    "page_errors": [
+      "http://www.psl.cs.columbia.edu: ConnectionError: HTTPConnectionPool(host='www.psl.cs.columbia.edu', port=80): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPConnection("
+    ]
+  },
+  "jianbo-shi": {
+    "accepts_undergrads": "unknown",
+    "evidence": [],
+    "group_page_url": null,
+    "pages_checked": [
+      "http://www.cis.upenn.edu/~jshi/"
+    ],
+    "verified": true
+  },
+  "jonathan-m-smith": {
+    "accepts_undergrads": "unknown",
+    "evidence": [],
+    "group_page_url": null,
+    "pages_checked": [
+      "http://www.cis.upenn.edu/~jms/"
+    ],
+    "verified": true
+  },
+  "oleg-sokolsky": {
+    "accepts_undergrads": "unknown",
+    "evidence": [],
+    "group_page_url": null,
+    "pages_checked": [
+      "http://www.cis.upenn.edu/~sokolsky/",
+      "http://rtg.cis.upenn.edu/"
+    ],
+    "verified": true,
+    "page_errors": [
+      "http://rtg.cis.upenn.edu/: ConnectionError: HTTPConnectionPool(host='rtg.cis.upenn.edu', port=80): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPConnection(host='rtg.c"
+    ]
+  },
+  "val-b-tannen": {
+    "accepts_undergrads": "unknown",
+    "evidence": [],
+    "group_page_url": null,
+    "pages_checked": [
+      "http://www.cis.upenn.edu/~val/"
+    ],
+    "verified": true
+  },
+  "camillo-jose-taylor": {
+    "accepts_undergrads": "unknown",
+    "evidence": [],
+    "group_page_url": null,
+    "pages_checked": [
+      "https://www.cis.upenn.edu/~cjtaylor/"
+    ],
+    "verified": true
+  },
+  "lyle-ungar": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [],
+    "group_page_url": "https://www.cis.upenn.edu/~ungar/",
+    "pages_checked": [
+      "http://www.cis.upenn.edu/~ungar"
+    ],
+    "verified": true
+  },
+  "erik-waingarten": {
+    "accepts_undergrads": "unknown",
+    "evidence": [],
+    "group_page_url": null,
+    "pages_checked": [
+      "https://sites.google.com/site/erikwaing/home"
+    ],
+    "verified": true
+  },
+  "duncan-j-watts": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [],
+    "group_page_url": "https://css.engineering.upenn.edu/project/integrative-experiments/",
+    "pages_checked": [
+      "https://duncanjwatts.com/",
+      "https://css.seas.upenn.edu/project/virtual-lab/",
+      "https://css.engineering.upenn.edu/project/group-synergy/",
+      "https://css.seas.upenn.edu/",
+      "https://css.engineering.upenn.edu/mack-institute-and-css-lab-team-up-on-media-bias-detection/"
+    ],
+    "verified": true
+  },
+  "stephanie-weirich": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [],
+    "group_page_url": "https://www.cis.upenn.edu/~sweirich/",
+    "pages_checked": [
+      "https://www.cis.upenn.edu/~sweirich/"
+    ],
+    "verified": true
+  },
+  "eric-wong": {
+    "accepts_undergrads": "yes",
+    "evidence": [
+      {
+        "quote": "Undergraduates/masters students",
+        "url": "https://www.cis.upenn.edu/~exwong/"
+      }
+    ],
+    "group_page_url": "https://www.cis.upenn.edu/~exwong/",
+    "pages_checked": [
+      "https://www.cis.upenn.edu/~exwong/",
+      "https://brachiolab.github.io/"
+    ],
+    "verified": true
+  },
+  "mark-yatskar": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [],
+    "group_page_url": "https://www.cis.upenn.edu/~myatskar/",
+    "pages_checked": [
+      "https://www.cis.upenn.edu/~myatskar/"
+    ],
+    "verified": true
+  },
+  "stephan-a-zdancewic": {
+    "accepts_undergrads": "no_undergrads_listed",
+    "evidence": [
+      {
+        "quote": "Undergraduate Sr. Thesis / Sr. Projects Supervised",
+        "url": "https://www.cis.upenn.edu/~stevez/"
+      },
+      {
+        "quote": "Undergraduate Summer Research Experiences Supervised",
+        "url": "https://www.cis.upenn.edu/~stevez/"
+      }
+    ],
+    "group_page_url": "https://www.cis.upenn.edu/~stevez/",
+    "pages_checked": [
+      "http://www.cis.upenn.edu/~stevez/"
+    ],
+    "verified": true
+  },
+  "mingmin-zhao": {
+    "accepts_undergrads": "yes",
+    "evidence": [
+      {
+        "quote": "We welcome PhD, Master’s, and undergraduate researchers.",
+        "url": "https://waves.seas.upenn.edu/"
+      }
+    ],
+    "group_page_url": "https://waves.seas.upenn.edu/",
+    "pages_checked": [
+      "https://www.cis.upenn.edu/~mingminz/",
+      "https://waves.seas.upenn.edu"
+    ],
+    "verified": true
+  }
+}

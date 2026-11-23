@@ -117,6 +117,7 @@ class FakeResponse:
         self.text = text
         self.status_code = status_code
         self.url = url
+        self.headers = {"Content-Type": "text/html; charset=utf-8"}
 
     def raise_for_status(self):
         if self.status_code >= 400:

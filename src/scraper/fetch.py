@@ -77,4 +77,7 @@ class PoliteFetcher:
         self._wait()
         resp = self.session.get(url, timeout=TIMEOUT_SECONDS)
         resp.raise_for_status()
+        if "charset" not in resp.headers.get("Content-Type", "").lower():
+            # requests falls back to ISO-8859-1 for text/* without a charset; most pages are UTF-8.
+            resp.encoding = resp.apparent_encoding or "utf-8"
         return resp
