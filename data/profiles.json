@@ -1,110 +1,20 @@
 {
   "version": 1,
   "profiles": [
-    {
-      "id": "p01",
-      "interests": "",
-      "courses": [],
-      "relevant_faculty_ids": [],
-      "notes": ""
-    },
-    {
-      "id": "p02",
-      "interests": "",
-      "courses": [],
-      "relevant_faculty_ids": [],
-      "notes": ""
-    },
-    {
-      "id": "p03",
-      "interests": "",
-      "courses": [],
-      "relevant_faculty_ids": [],
-      "notes": ""
-    },
-    {
-      "id": "p04",
-      "interests": "",
-      "courses": [],
-      "relevant_faculty_ids": [],
-      "notes": ""
-    },
-    {
-      "id": "p05",
-      "interests": "",
-      "courses": [],
-      "relevant_faculty_ids": [],
-      "notes": ""
-    },
-    {
-      "id": "p06",
-      "interests": "",
-      "courses": [],
-      "relevant_faculty_ids": [],
-      "notes": ""
-    },
-    {
-      "id": "p07",
-      "interests": "",
-      "courses": [],
-      "relevant_faculty_ids": [],
-      "notes": ""
-    },
-    {
-      "id": "p08",
-      "interests": "",
-      "courses": [],
-      "relevant_faculty_ids": [],
-      "notes": ""
-    },
-    {
-      "id": "p09",
-      "interests": "",
-      "courses": [],
-      "relevant_faculty_ids": [],
-      "notes": ""
-    },
-    {
-      "id": "p10",
-      "interests": "",
-      "courses": [],
-      "relevant_faculty_ids": [],
-      "notes": ""
-    },
-    {
-      "id": "p11",
-      "interests": "",
-      "courses": [],
-      "relevant_faculty_ids": [],
-      "notes": ""
-    },
-    {
-      "id": "p12",
-      "interests": "",
-      "courses": [],
-      "relevant_faculty_ids": [],
-      "notes": ""
-    },
-    {
-      "id": "p13",
-      "interests": "",
-      "courses": [],
-      "relevant_faculty_ids": [],
-      "notes": ""
-    },
-    {
-      "id": "p14",
-      "interests": "",
-      "courses": [],
-      "relevant_faculty_ids": [],
-      "notes": ""
-    },
-    {
-      "id": "p15",
-      "interests": "",
-      "courses": [],
-      "relevant_faculty_ids": [],
-      "notes": ""
-    }
+    { "id": "p01", "interests": "I want to work on language models, especially how chatbots reason through multi-step questions and why they sometimes make things up.", "courses": ["CIS 1200", "CIS 1600"], "relevant_faculty_ids": ["chris-callison-burch", "mark-yatskar", "lyle-ungar", "mayur-naik", "eric-wong"], "notes": "single-area: NLP / LLMs" },
+    { "id": "p02", "interests": "I'm interested in getting computers to understand images and video, like recognizing objects or reconstructing 3D scenes from photos.", "courses": ["CIS 1200", "CIS 1210"], "relevant_faculty_ids": ["camillo-jose-taylor", "jianbo-shi", "kostas-daniilidis", "lingjie-liu"], "notes": "single-area: computer vision" },
+    { "id": "p03", "interests": "I care about keeping software and systems secure, finding vulnerabilities before attackers do, and making programs that can't be easily hacked.", "courses": ["CIS 1200", "CIS 2400"], "relevant_faculty_ids": ["pratyush-mishra", "sebastian-angel-2", "michael-hicks", "stephan-a-zdancewic", "andreas-haeberlen"], "notes": "single-area: security" },
+    { "id": "p04", "interests": "I like the math side of CS: designing algorithms and proving how fast they can possibly be.", "courses": ["CIS 1600", "CIS 2620", "CIS 3200"], "relevant_faculty_ids": ["anindya-de", "erik-waingarten", "sampath-kannan"], "notes": "single-area: theory / algorithms" },
+    { "id": "p05", "interests": "I want to build robots that learn from experience instead of being hand-programmed, like a robot arm that figures out how to pick up new objects.", "courses": ["CIS 1200", "CIS 3900"], "relevant_faculty_ids": ["dinesh-jayaraman-2", "eric-eaton", "kostas-daniilidis", "jiatao-gu", "jiayuan-mao"], "notes": "interdisciplinary: robotics + ML" },
+    { "id": "p06", "interests": "I'm pre-med but love coding. I'd like to use machine learning on medical records or biology data to help doctors make better decisions.", "courses": ["CIS 1200"], "relevant_faculty_ids": ["kevin-b-johnson", "pranam-chatterjee", "sharath-chandra-guntuku", "eva-dyer", "jacob-gardner"], "notes": "interdisciplinary: ML + medicine/biology" },
+    { "id": "p07", "interests": "I'm curious how people think and how computer tools could help them think better, maybe studying how programmers actually use their tools.", "courses": ["CIS 1200", "CIS 1210"], "relevant_faculty_ids": ["andrew-head", "danae-metaxa", "swapneel-sheth"], "notes": "interdisciplinary: HCI + cognition" },
+    { "id": "p08", "interests": "I really like AI and want to get involved in research, but I'm not sure what area yet.", "courses": ["CIS 1200"], "relevant_faculty_ids": ["eric-eaton", "chris-callison-burch", "eric-wong", "surbhi-goel", "mayur-naik"], "notes": "vague: labels = broad AI/ML faculty most likely to fit an undecided freshman" },
+    { "id": "p09", "interests": "Something with data and making an impact.", "courses": ["CIS 1200", "CIS 1600"], "relevant_faculty_ids": ["zachary-ives", "susan-b-davidson", "duncan-j-watts", "ryan-marcus"], "notes": "vague: labels = data science / applied ML" },
+    { "id": "p10", "interests": "Systems stuff.", "courses": ["CIS 1200", "CIS 1210", "CIS 2400", "CIS 4710", "CIS 1912"], "relevant_faculty_ids": ["joseph-devietti", "benjamin-c-lee", "vincent-liu", "boon-thau-loo", "josh-fried"], "notes": "course-heavy: architecture / OS / systems" },
+    { "id": "p11", "interests": "Mostly interested in what I've liked in class.", "courses": ["CIS 1200", "CIS 1210", "CIS 3200", "CIS 4190", "CIS 4500"], "relevant_faculty_ids": ["shivani-agarwal", "michael-kearns", "ryan-marcus", "zachary-ives", "surbhi-goel"], "notes": "course-heavy: ML + data + algorithms" },
+    { "id": "p12", "interests": "I want to work on programming languages and tools that can prove a program is correct before it ever runs.", "courses": ["CIS 1200", "CIS 1600"], "relevant_faculty_ids": ["benjamin-c-pierce", "stephanie-weirich", "stephan-a-zdancewic", "rajeev-alur", "michael-hicks"], "notes": "niche: PL / formal verification" },
+    { "id": "p13", "interests": "I'm fascinated by quantum computers and new kinds of hardware, and want to help build the compilers and systems software that make them programmable.", "courses": ["CIS 1200", "CIS 1600"], "relevant_faculty_ids": ["gushu-li", "joseph-devietti", "benjamin-c-lee"], "notes": "niche: quantum computing" },
+    { "id": "p14", "interests": "I want to use AI to understand public health from social media, like tracking how people talk about mental health or wellbeing online.", "courses": ["CIS 1200"], "relevant_faculty_ids": ["sharath-chandra-guntuku", "lyle-ungar", "duncan-j-watts"], "notes": "applied: AI for health / social media" },
+    { "id": "p15", "interests": "I'm interested in making AI systems more trustworthy, so they're robust, fair, and behave the way we expect even in weird situations.", "courses": ["CIS 1200", "CIS 4190"], "relevant_faculty_ids": ["eric-wong", "aaron-roth", "osbert-bastani", "surbhi-goel", "michael-kearns", "mark-yatskar"], "notes": "applied: trustworthy / robust ML" }
   ]
 }
