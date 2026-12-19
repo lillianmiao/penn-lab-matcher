@@ -1,2 +1,5 @@
 requests==2.32.3
 beautifulsoup4==4.12.3
+numpy==2.5.5
+scikit-learn==1.10.0
+sentence-transformers==6.3.0

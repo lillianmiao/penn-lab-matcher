@@ -1,0 +1,4 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: needs the real embedding model (one-time download); run with -m slow"]
+addopts = "-m 'not slow'"
