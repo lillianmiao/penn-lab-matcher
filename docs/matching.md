@@ -7,6 +7,10 @@ Three matchers share one interface, `match(profile, k=5) -> list[Match]`
 All three match against the same text: each faculty member's CIS profile `research_text` from
 [`data/faculty.json`](../data/faculty.json). V1 does not use personal-site text.
 
+**Results at a glance** (15 hand-labeled profiles; full numbers and CIs in [benchmark.md](benchmark.md)):
+TF-IDF precision@5 0.400, embedding 0.480, re-rank 0.480. The app defaults to the embedding matcher because it
+tied the re-rank and is simpler. Where these pieces sit in the pipeline is in [architecture.md](architecture.md).
+
 ## 1. TF-IDF keyword baseline
 
 [`src/matchers/tfidf.py`](../src/matchers/tfidf.py)

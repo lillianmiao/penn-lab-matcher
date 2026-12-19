@@ -1,5 +1,7 @@
 # penn-lab-matcher
 
+[![CI](https://github.com/lillianmiao/penn-lab-matcher/actions/workflows/ci.yml/badge.svg)](https://github.com/lillianmiao/penn-lab-matcher/actions/workflows/ci.yml)
+
 A Python project for matching Penn students with research labs.
 
 ## Setup

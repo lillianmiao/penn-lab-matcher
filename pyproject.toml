@@ -2,3 +2,12 @@
 testpaths = ["tests"]
 markers = ["slow: needs the real embedding model (one-time download); run with -m slow"]
 addopts = "-m 'not slow'"
+
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+extend-exclude = ["tests/fixtures"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]  # pycodestyle, pyflakes, import sorting
+ignore = ["E501"]  # long regexes and quoted test text read better unwrapped; line-length still guides new code

@@ -1,3 +1,8 @@
+import json
+
+import pytest
+
+from src.scraper import verify_undergrad
 from src.scraper.undergrad import (
     analyze_page,
     candidate_links,
@@ -110,11 +115,6 @@ def test_candidate_links_rank_and_scope():
 
 # --- verify script -------------------------------------------------------------
 
-import json
-
-import pytest
-
-from src.scraper import verify_undergrad
 
 
 def _write(tmp_path, data):

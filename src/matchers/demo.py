@@ -56,7 +56,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"{pid}: {p.interests}")
         print(f"courses: {', '.join(p.courses) or '(none)'}   (neither matcher uses courses)")
         print("-" * args.width)
-        print(side_by_side([f"TF-IDF baseline"], [f"Embedding ({embedding.encoder.model_name})"], col)[0])
+        print(side_by_side(["TF-IDF baseline"], [f"Embedding ({embedding.encoder.model_name})"], col)[0])
         print(side_by_side(["-" * col], ["-" * col], col)[0])
         for rank, (a, b) in enumerate(zip(tfidf.match(p, args.k), embedding.match(p, args.k)), 1):
             left = cell(rank, names[a.faculty_id], a.score, a.explanation, col)
