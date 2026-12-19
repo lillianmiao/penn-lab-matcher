@@ -103,3 +103,18 @@ def test_app_flags_weak_matches_and_nests_courses_in_advanced():
     at.button(key="find").click().run()
     assert not at.exception
     assert sum("weaker match" in m.value for m in at.markdown) == 5
+
+
+def test_undergrad_evidence_has_no_student_names_or_emails():
+    """Evidence quotes are cut to the section heading: one line, no emails. Lists of student names must not be
+    committed (re-running src.scraper.undergrad produces full quotes; cut them before committing)."""
+    import json
+    import re
+
+    data = json.loads((ROOT / "data/undergrad_status.json").read_text(encoding="utf-8"))
+    quotes = [ev["quote"] for entry in data.values() for ev in entry.get("evidence") or []]
+    assert quotes
+    for q in quotes:
+        assert "\n" not in q, q
+        assert not re.search(r"[\w.+-]+@[\w-]+\.[\w.]+", q), q
+        assert len(q) <= 80, q

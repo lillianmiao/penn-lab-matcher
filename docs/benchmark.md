@@ -71,6 +71,7 @@ Use `notes` for:
 
 ### 6. Known limitations
 
+- **Relevance labels drafted with an LLM and reviewed by the author.** The drafts may have shaped the final labels.
 - **One labeler.** There's no agreement check between labelers, so the labels reflect one person's judgment.
 - **15 profiles.** That's a small set, so results come with bootstrap 95% confidence intervals and should be read as rough.
 
