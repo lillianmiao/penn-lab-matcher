@@ -1,0 +1,2018 @@
+{
+  "config": {
+    "run_date": "2026-12-19",
+    "k": 5,
+    "embedding_model": "all-MiniLM-L6-v2",
+    "alpha": 0.8,
+    "rerank_top_n": 20,
+    "excluded_courses": [
+      "CIS 1901",
+      "CIS 1902",
+      "CIS 1903",
+      "CIS 1904",
+      "CIS 1905",
+      "CIS 1911",
+      "CIS 1912",
+      "CIS 1921",
+      "CIS 1951",
+      "CIS 1952",
+      "CIS 1953",
+      "CIS 1961",
+      "CIS 1962",
+      "CIS 1990",
+      "CIS 3990",
+      "CIS 4000",
+      "CIS 4010",
+      "CIS 4100",
+      "CIS 4110",
+      "CIS 4970",
+      "CIS 4980"
+    ],
+    "tfidf_stop_words": "sklearn built-in english",
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 0,
+    "label_freeze_commit": "80e822076c2861b4e22c92f059b2302bb0d58261",
+    "labels_match_freeze": true,
+    "profiles_sha256": "c7d6f42abe72294a2f366935b10047287a699d4b5ecda83e02563998b19cda2d",
+    "faculty_scraped_at": "2026-11-22",
+    "courses_snapshot_date": "2026-11-22"
+  },
+  "summary": {
+    "tfidf": {
+      "precision_at_5": {
+        "mean": 0.4,
+        "ci_low": 0.2933333333,
+        "ci_high": 0.5066666667
+      },
+      "hit_rate_at_5": {
+        "mean": 0.9333333333,
+        "ci_low": 0.8,
+        "ci_high": 1.0
+      }
+    },
+    "embedding": {
+      "precision_at_5": {
+        "mean": 0.48,
+        "ci_low": 0.3733333333,
+        "ci_high": 0.5866666667
+      },
+      "hit_rate_at_5": {
+        "mean": 1.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0
+      }
+    },
+    "rerank": {
+      "precision_at_5": {
+        "mean": 0.48,
+        "ci_low": 0.36,
+        "ci_high": 0.6
+      },
+      "hit_rate_at_5": {
+        "mean": 1.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0
+      }
+    }
+  },
+  "paired_differences": {
+    "embedding_minus_tfidf": {
+      "precision_at_5": {
+        "mean": 0.08,
+        "ci_low": -0.0266666667,
+        "ci_high": 0.1866666667
+      },
+      "hit_rate_at_5": {
+        "mean": 0.0666666667,
+        "ci_low": 0.0,
+        "ci_high": 0.2
+      }
+    },
+    "rerank_minus_tfidf": {
+      "precision_at_5": {
+        "mean": 0.08,
+        "ci_low": -0.0133333333,
+        "ci_high": 0.1733333333
+      },
+      "hit_rate_at_5": {
+        "mean": 0.0666666667,
+        "ci_low": 0.0,
+        "ci_high": 0.2
+      }
+    },
+    "rerank_minus_embedding": {
+      "precision_at_5": {
+        "mean": 0.0,
+        "ci_low": -0.0666666667,
+        "ci_high": 0.0666666667
+      },
+      "hit_rate_at_5": {
+        "mean": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      }
+    }
+  },
+  "per_profile": [
+    {
+      "id": "p01",
+      "kind": "single-area",
+      "interests": "I want to work on language models, especially how chatbots reason through multi-step questions and why they sometimes make things up.",
+      "courses": [
+        "CIS 1200",
+        "CIS 1600"
+      ],
+      "relevant": [
+        "chris-callison-burch",
+        "eric-wong",
+        "lyle-ungar",
+        "mark-yatskar",
+        "mayur-naik"
+      ],
+      "max_precision": 1.0,
+      "matchers": {
+        "tfidf": {
+          "top": [
+            {
+              "id": "chris-callison-burch",
+              "score": 0.1012,
+              "relevant": true,
+              "explanation": "Shared keywords: reason, questions, language models, work, make"
+            },
+            {
+              "id": "lyle-ungar",
+              "score": 0.0775,
+              "relevant": true,
+              "explanation": "Shared keywords: chatbots, questions, language models, work"
+            },
+            {
+              "id": "meena-jagadeesan",
+              "score": 0.0628,
+              "relevant": false,
+              "explanation": "Shared keywords: multi, models, work"
+            },
+            {
+              "id": "pranam-chatterjee",
+              "score": 0.0603,
+              "relevant": false,
+              "explanation": "Shared keywords: multi, especially, questions, models, work"
+            },
+            {
+              "id": "jiatao-gu",
+              "score": 0.057,
+              "relevant": false,
+              "explanation": "Shared keywords: reason, especially, language, models, work"
+            }
+          ],
+          "precision_at_5": 0.4,
+          "hit_at_5": 1.0
+        },
+        "embedding": {
+          "top": [
+            {
+              "id": "oleg-sokolsky",
+              "score": 0.5522,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Projects involving large language models and robotic systems examine how intelligent machines can plan and complete tasks while respecting safety constraints.\""
+            },
+            {
+              "id": "chris-callison-burch",
+              "score": 0.5351,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Recent projects increasingly center on large language models and multimodal AI systems, including methods for evaluating the quality of AI-generated responses, developing models that interpret both language and images,…\""
+            },
+            {
+              "id": "lyle-ungar",
+              "score": 0.5328,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Because every such study produces a transcript, his group’s language-analysis tools become a way to measure what actually happens in human-AI interaction.\""
+            },
+            {
+              "id": "mark-yatskar",
+              "score": 0.4945,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Across these projects, his lab asks how AI can use language not only to improve performance, but also to make its reasoning easier for people to understand, evaluate and correct.\""
+            },
+            {
+              "id": "mayur-naik",
+              "score": 0.4811,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Recent projects investigate how accurately language models can solve mathematical problems, evaluate proofs, and recognize errors in complex reasoning.\""
+            }
+          ],
+          "precision_at_5": 0.8,
+          "hit_at_5": 1.0
+        },
+        "rerank": {
+          "top": [
+            {
+              "id": "oleg-sokolsky",
+              "score": 0.5143,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Projects involving large language models and robotic systems examine how intelligent machines can plan and complete tasks while respecting safety constraints.\" · Related courses: CIS 1600 (0.40), CIS 1200 (0.33)"
+            },
+            {
+              "id": "chris-callison-burch",
+              "score": 0.4788,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Recent projects increasingly center on large language models and multimodal AI systems, including methods for evaluating the quality of AI-generated responses, developing models that interpret both language and images,…\" · Related courses: CIS 1200 (0.26), CIS 1600 (0.25)"
+            },
+            {
+              "id": "lyle-ungar",
+              "score": 0.4612,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Because every such study produces a transcript, his group’s language-analysis tools become a way to measure what actually happens in human-AI interaction.\" · Related courses: CIS 1200 (0.19), CIS 1600 (0.16)"
+            },
+            {
+              "id": "mayur-naik",
+              "score": 0.4612,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Recent projects investigate how accurately language models can solve mathematical problems, evaluate proofs, and recognize errors in complex reasoning.\" · Related courses: CIS 1200 (0.39), CIS 1600 (0.37)"
+            },
+            {
+              "id": "duncan-j-watts",
+              "score": 0.4573,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"By comparing human reasoning with the capabilities of large language models, he explores what artificial intelligence can reveal about human understanding and where important differences remain.\" · Related courses: CIS 1600 (0.47), CIS 1200 (0.31)"
+            }
+          ],
+          "precision_at_5": 0.6,
+          "hit_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "p02",
+      "kind": "single-area",
+      "interests": "I'm interested in getting computers to understand images and video, like recognizing objects or reconstructing 3D scenes from photos.",
+      "courses": [
+        "CIS 1200",
+        "CIS 1210"
+      ],
+      "relevant": [
+        "camillo-jose-taylor",
+        "jianbo-shi",
+        "kostas-daniilidis",
+        "lingjie-liu"
+      ],
+      "max_precision": 0.8,
+      "matchers": {
+        "tfidf": {
+          "top": [
+            {
+              "id": "lingjie-liu",
+              "score": 0.1595,
+              "relevant": true,
+              "explanation": "Shared keywords: 3d, scenes, like, reconstructing, images video"
+            },
+            {
+              "id": "jiatao-gu",
+              "score": 0.1453,
+              "relevant": false,
+              "explanation": "Shared keywords: interested, 3d scenes, images video, objects, understand"
+            },
+            {
+              "id": "jianbo-shi",
+              "score": 0.0735,
+              "relevant": true,
+              "explanation": "Shared keywords: images, recognizing, objects, computers, video"
+            },
+            {
+              "id": "mark-yatskar",
+              "score": 0.0713,
+              "relevant": false,
+              "explanation": "Shared keywords: recognizing objects, images, understand"
+            },
+            {
+              "id": "camillo-jose-taylor",
+              "score": 0.0543,
+              "relevant": true,
+              "explanation": "Shared keywords: video, objects, scenes, computers, understand"
+            }
+          ],
+          "precision_at_5": 0.6,
+          "hit_at_5": 1.0
+        },
+        "embedding": {
+          "top": [
+            {
+              "id": "camillo-jose-taylor",
+              "score": 0.5491,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"A longstanding focus of his research is three-dimensional reconstruction, which allows computers to create detailed models of real-world objects and environments from photographs and video.\""
+            },
+            {
+              "id": "jiatao-gu",
+              "score": 0.5375,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Recent projects in this area include systems that generate 3D-consistent video, reconstruct geometry and physical properties from video, and produce physics-grounded motion that better reflects how objects and…\""
+            },
+            {
+              "id": "jianbo-shi",
+              "score": 0.5359,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"His research in first-person vision examines video captured from an individual’s perspective to help computers interpret human activities, intentions, and interactions with their environments.\""
+            },
+            {
+              "id": "kostas-daniilidis",
+              "score": 0.5131,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"His work develops methods that allow computers and robots to recognize objects, interpret movement, and construct three-dimensional representations of their surroundings.\""
+            },
+            {
+              "id": "lingjie-liu",
+              "score": 0.5117,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Recent projects explore areas such as reconstructing motion from single-camera video, modeling physical dynamics in generated scenes, and creating systems that link visual realism with an understanding of how the world…\""
+            }
+          ],
+          "precision_at_5": 0.8,
+          "hit_at_5": 1.0
+        },
+        "rerank": {
+          "top": [
+            {
+              "id": "camillo-jose-taylor",
+              "score": 0.4752,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"A longstanding focus of his research is three-dimensional reconstruction, which allows computers to create detailed models of real-world objects and environments from photographs and video.\" · Related courses: CIS 1200 (0.20), CIS 1210 (0.16)"
+            },
+            {
+              "id": "jianbo-shi",
+              "score": 0.4697,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"His research in first-person vision examines video captured from an individual’s perspective to help computers interpret human activities, intentions, and interactions with their environments.\" · Related courses: CIS 1200 (0.26), CIS 1210 (0.15)"
+            },
+            {
+              "id": "jiatao-gu",
+              "score": 0.4617,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Recent projects in this area include systems that generate 3D-consistent video, reconstruct geometry and physical properties from video, and produce physics-grounded motion that better reflects how objects and…\" · Related courses: CIS 1200 (0.24), CIS 1210 (0.08)"
+            },
+            {
+              "id": "lingjie-liu",
+              "score": 0.4506,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Recent projects explore areas such as reconstructing motion from single-camera video, modeling physical dynamics in generated scenes, and creating systems that link visual realism with an understanding of how the world…\" · Related courses: CIS 1200 (0.27), CIS 1210 (0.15)"
+            },
+            {
+              "id": "kostas-daniilidis",
+              "score": 0.4431,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"His work develops methods that allow computers and robots to recognize objects, interpret movement, and construct three-dimensional representations of their surroundings.\" · Related courses: CIS 1200 (0.19), CIS 1210 (0.13)"
+            }
+          ],
+          "precision_at_5": 0.8,
+          "hit_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "p03",
+      "kind": "single-area",
+      "interests": "I care about keeping software and systems secure, finding vulnerabilities before attackers do, and making programs that can't be easily hacked.",
+      "courses": [
+        "CIS 1200",
+        "CIS 2400"
+      ],
+      "relevant": [
+        "andreas-haeberlen",
+        "michael-hicks",
+        "pratyush-mishra",
+        "sebastian-angel-2",
+        "stephan-a-zdancewic"
+      ],
+      "max_precision": 1.0,
+      "matchers": {
+        "tfidf": {
+          "top": [
+            {
+              "id": "michael-hicks",
+              "score": 0.1051,
+              "relevant": true,
+              "explanation": "Shared keywords: systems secure, vulnerabilities, software systems"
+            },
+            {
+              "id": "sebastian-angel-2",
+              "score": 0.0745,
+              "relevant": true,
+              "explanation": "Shared keywords: keeping, software systems, programs"
+            },
+            {
+              "id": "benjamin-c-pierce",
+              "score": 0.0651,
+              "relevant": false,
+              "explanation": "Shared keywords: programs, software, vulnerabilities, secure, systems"
+            },
+            {
+              "id": "stephan-a-zdancewic",
+              "score": 0.0639,
+              "relevant": true,
+              "explanation": "Shared keywords: programs, software, vulnerabilities, secure, systems"
+            },
+            {
+              "id": "mayur-naik",
+              "score": 0.0578,
+              "relevant": false,
+              "explanation": "Shared keywords: vulnerabilities, programs, software, making, systems"
+            }
+          ],
+          "precision_at_5": 0.6,
+          "hit_at_5": 1.0
+        },
+        "embedding": {
+          "top": [
+            {
+              "id": "michael-hicks",
+              "score": 0.5764,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"These advances contribute to a broader effort to make software security an integral part of development rather than a concern addressed after vulnerabilities emerge.\""
+            },
+            {
+              "id": "benjamin-c-pierce",
+              "score": 0.4889,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Benjamin C. Pierce’s research examines how programming languages and software development tools can make computer programs more reliable, secure, and easier to understand.\""
+            },
+            {
+              "id": "sebastian-angel-2",
+              "score": 0.4865,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Together, these efforts support the development of computing systems that offer stronger privacy, security, reliability and performance for both users and developers.\""
+            },
+            {
+              "id": "swapneel-sheth",
+              "score": 0.4607,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"His research brings together software design, privacy, and social computing to examine how technical decisions influence broader societal concerns.\""
+            },
+            {
+              "id": "oleg-sokolsky",
+              "score": 0.4493,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Oleg Sokolsky’s research focuses on ensuring that computer systems operate safely and reliably, particularly when their decisions affect the physical world.\""
+            }
+          ],
+          "precision_at_5": 0.4,
+          "hit_at_5": 1.0
+        },
+        "rerank": {
+          "top": [
+            {
+              "id": "michael-hicks",
+              "score": 0.5372,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"These advances contribute to a broader effort to make software security an integral part of development rather than a concern addressed after vulnerabilities emerge.\" · Related courses: CIS 2400 (0.38), CIS 1200 (0.38)"
+            },
+            {
+              "id": "benjamin-c-pierce",
+              "score": 0.483,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Benjamin C. Pierce’s research examines how programming languages and software development tools can make computer programs more reliable, secure, and easier to understand.\" · Related courses: CIS 2400 (0.46), CIS 1200 (0.46)"
+            },
+            {
+              "id": "swapneel-sheth",
+              "score": 0.4724,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"His research brings together software design, privacy, and social computing to examine how technical decisions influence broader societal concerns.\" · Related courses: CIS 2400 (0.52), CIS 1200 (0.52)"
+            },
+            {
+              "id": "sebastian-angel-2",
+              "score": 0.4517,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Together, these efforts support the development of computing systems that offer stronger privacy, security, reliability and performance for both users and developers.\" · Related courses: CIS 2400 (0.36), CIS 1200 (0.26)"
+            },
+            {
+              "id": "stephan-a-zdancewic",
+              "score": 0.4494,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Together, these efforts contribute to a broader goal of developing programming technologies that are more expressive, efficient, and trustworthy.\" · Related courses: CIS 1200 (0.51), CIS 2400 (0.45)"
+            }
+          ],
+          "precision_at_5": 0.6,
+          "hit_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "p04",
+      "kind": "single-area",
+      "interests": "I like the math side of CS: designing algorithms and proving how fast they can possibly be.",
+      "courses": [
+        "CIS 1600",
+        "CIS 2620",
+        "CIS 3200"
+      ],
+      "relevant": [
+        "anindya-de",
+        "erik-waingarten",
+        "sampath-kannan"
+      ],
+      "max_precision": 0.6,
+      "matchers": {
+        "tfidf": {
+          "top": [
+            {
+              "id": "erik-waingarten",
+              "score": 0.077,
+              "relevant": true,
+              "explanation": "Shared keywords: designing algorithms, proving"
+            },
+            {
+              "id": "andrew-head",
+              "score": 0.0553,
+              "relevant": false,
+              "explanation": "Shared keywords: math"
+            },
+            {
+              "id": "danae-metaxa",
+              "score": 0.0407,
+              "relevant": false,
+              "explanation": "Shared keywords: like, algorithms"
+            },
+            {
+              "id": "mingmin-zhao",
+              "score": 0.0392,
+              "relevant": false,
+              "explanation": "Shared keywords: like"
+            },
+            {
+              "id": "lingjie-liu",
+              "score": 0.0359,
+              "relevant": false,
+              "explanation": "Shared keywords: like"
+            }
+          ],
+          "precision_at_5": 0.2,
+          "hit_at_5": 1.0
+        },
+        "embedding": {
+          "top": [
+            {
+              "id": "jean-gallier",
+              "score": 0.588,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"More recently, his work in discrete mathematics, mathematical logic, and computability has continued to examine the principles underlying algorithms and computation.\""
+            },
+            {
+              "id": "anindya-de",
+              "score": 0.5536,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Anindya De’s research investigates the mathematical foundations of computer science, seeking to understand how efficiently computers can learn, process information, and solve complex problems.\""
+            },
+            {
+              "id": "sampath-kannan",
+              "score": 0.5331,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"These studies seek to uncover the mathematical principles behind algorithmic behavior and provide a deeper understanding of its economic and societal consequences.\""
+            },
+            {
+              "id": "swapneel-sheth",
+              "score": 0.5065,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Sheth extends these interests into computer science education, developing approaches that emphasize hands-on learning, collaborative problem-solving, and practical software engineering experience.\""
+            },
+            {
+              "id": "erik-waingarten",
+              "score": 0.4927,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Erik Waingarten specializes in theoretical computer science, specifically designing algorithms for massive datasets.\""
+            }
+          ],
+          "precision_at_5": 0.6,
+          "hit_at_5": 1.0
+        },
+        "rerank": {
+          "top": [
+            {
+              "id": "jean-gallier",
+              "score": 0.5721,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"More recently, his work in discrete mathematics, mathematical logic, and computability has continued to examine the principles underlying algorithms and computation.\" · Related courses: CIS 1600 (0.55), CIS 2620 (0.51)"
+            },
+            {
+              "id": "anindya-de",
+              "score": 0.546,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Anindya De’s research investigates the mathematical foundations of computer science, seeking to understand how efficiently computers can learn, process information, and solve complex problems.\" · Related courses: CIS 1600 (0.60), CIS 3200 (0.49)"
+            },
+            {
+              "id": "sampath-kannan",
+              "score": 0.528,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"These studies seek to uncover the mathematical principles behind algorithmic behavior and provide a deeper understanding of its economic and societal consequences.\" · Related courses: CIS 1600 (0.53), CIS 3200 (0.50)"
+            },
+            {
+              "id": "erik-waingarten",
+              "score": 0.4864,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Erik Waingarten specializes in theoretical computer science, specifically designing algorithms for massive datasets.\" · Related courses: CIS 1600 (0.48), CIS 2620 (0.45)"
+            },
+            {
+              "id": "swapneel-sheth",
+              "score": 0.4863,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Sheth extends these interests into computer science education, developing approaches that emphasize hands-on learning, collaborative problem-solving, and practical software engineering experience.\" · Related courses: CIS 1600 (0.48), CIS 3200 (0.40)"
+            }
+          ],
+          "precision_at_5": 0.6,
+          "hit_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "p05",
+      "kind": "interdisciplinary",
+      "interests": "I want to build robots that learn from experience instead of being hand-programmed, like a robot arm that figures out how to pick up new objects.",
+      "courses": [
+        "CIS 1200",
+        "CIS 3900"
+      ],
+      "relevant": [
+        "dinesh-jayaraman-2",
+        "eric-eaton",
+        "jiatao-gu",
+        "jiayuan-mao",
+        "kostas-daniilidis"
+      ],
+      "max_precision": 1.0,
+      "matchers": {
+        "tfidf": {
+          "top": [
+            {
+              "id": "dinesh-jayaraman-2",
+              "score": 0.0852,
+              "relevant": true,
+              "explanation": "Shared keywords: robot, robots, new"
+            },
+            {
+              "id": "kostas-daniilidis",
+              "score": 0.081,
+              "relevant": true,
+              "explanation": "Shared keywords: robots learn, objects, new"
+            },
+            {
+              "id": "eric-eaton",
+              "score": 0.0708,
+              "relevant": true,
+              "explanation": "Shared keywords: robots learn, objects, build, new"
+            },
+            {
+              "id": "surbhi-goel",
+              "score": 0.0563,
+              "relevant": false,
+              "explanation": "Shared keywords: instead, like, learn, new"
+            },
+            {
+              "id": "mingmin-zhao",
+              "score": 0.0528,
+              "relevant": false,
+              "explanation": "Shared keywords: like, robots, build"
+            }
+          ],
+          "precision_at_5": 0.6,
+          "hit_at_5": 1.0
+        },
+        "embedding": {
+          "top": [
+            {
+              "id": "eric-eaton",
+              "score": 0.6689,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Recent research explores how robots can learn to perform new combinations of tasks with limited training data, improving their adaptability and efficiency.\""
+            },
+            {
+              "id": "dinesh-jayaraman-2",
+              "score": 0.5614,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"To scale robot learning to new robots, tasks, and environments, he leverages foundation models to automate the tedious aspects of robotic engineering.\""
+            },
+            {
+              "id": "kostas-daniilidis",
+              "score": 0.5434,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"His recent research explores how artificial intelligence and three-dimensional perception can help robots learn new tasks, manipulate objects, and operate in challenging real-world settings.\""
+            },
+            {
+              "id": "jiayuan-mao",
+              "score": 0.5414,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Robotics serves as a central testbed for this research, which spans machine learning, computer vision, robotics, and natural language processing.\""
+            },
+            {
+              "id": "stephen-lane",
+              "score": 0.5307,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"By combining neural networks with rule-based approaches, Lane has investigated how robots can acquire new skills through practice and adapt their movements to changing conditions.\""
+            }
+          ],
+          "precision_at_5": 0.8,
+          "hit_at_5": 1.0
+        },
+        "rerank": {
+          "top": [
+            {
+              "id": "eric-eaton",
+              "score": 0.596,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Recent research explores how robots can learn to perform new combinations of tasks with limited training data, improving their adaptability and efficiency.\" · Related courses: CIS 3900 (0.45), CIS 1200 (0.16)"
+            },
+            {
+              "id": "dinesh-jayaraman-2",
+              "score": 0.5166,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"To scale robot learning to new robots, tasks, and environments, he leverages foundation models to automate the tedious aspects of robotic engineering.\" · Related courses: CIS 3900 (0.43), CIS 1200 (0.25)"
+            },
+            {
+              "id": "stephen-lane",
+              "score": 0.5119,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"By combining neural networks with rule-based approaches, Lane has investigated how robots can acquire new skills through practice and adapt their movements to changing conditions.\" · Related courses: CIS 3900 (0.46), CIS 1200 (0.41)"
+            },
+            {
+              "id": "jiayuan-mao",
+              "score": 0.5108,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Robotics serves as a central testbed for this research, which spans machine learning, computer vision, robotics, and natural language processing.\" · Related courses: CIS 3900 (0.48), CIS 1200 (0.29)"
+            },
+            {
+              "id": "kostas-daniilidis",
+              "score": 0.5022,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"His recent research explores how artificial intelligence and three-dimensional perception can help robots learn new tasks, manipulate objects, and operate in challenging real-world settings.\" · Related courses: CIS 3900 (0.48), CIS 1200 (0.19)"
+            }
+          ],
+          "precision_at_5": 0.8,
+          "hit_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "p06",
+      "kind": "interdisciplinary",
+      "interests": "I'm pre-med but love coding. I'd like to use machine learning on medical records or biology data to help doctors make better decisions.",
+      "courses": [
+        "CIS 1200"
+      ],
+      "relevant": [
+        "eva-dyer",
+        "jacob-gardner",
+        "kevin-b-johnson",
+        "pranam-chatterjee",
+        "sharath-chandra-guntuku"
+      ],
+      "max_precision": 1.0,
+      "matchers": {
+        "tfidf": {
+          "top": [
+            {
+              "id": "rajeev-alur",
+              "score": 0.0939,
+              "relevant": false,
+              "explanation": "Shared keywords: use machine, medical, decisions, machine learning, data"
+            },
+            {
+              "id": "josh-fried",
+              "score": 0.0785,
+              "relevant": false,
+              "explanation": "Shared keywords: make better, use"
+            },
+            {
+              "id": "mark-yatskar",
+              "score": 0.0767,
+              "relevant": false,
+              "explanation": "Shared keywords: better, use, medical, help, data"
+            },
+            {
+              "id": "kostas-daniilidis",
+              "score": 0.0722,
+              "relevant": false,
+              "explanation": "Shared keywords: use machine, better, decisions, machine learning, help"
+            },
+            {
+              "id": "kevin-b-johnson",
+              "score": 0.0676,
+              "relevant": true,
+              "explanation": "Shared keywords: medical, records, use, help, decisions"
+            }
+          ],
+          "precision_at_5": 0.2,
+          "hit_at_5": 1.0
+        },
+        "embedding": {
+          "top": [
+            {
+              "id": "eric-eaton",
+              "score": 0.613,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Working alongside medical researchers, he develops systems that integrate information from medical imaging, video, speech, and patient records to improve clinical understanding and decision-making.\""
+            },
+            {
+              "id": "kevin-b-johnson",
+              "score": 0.5683,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"By connecting computational innovation with the practical needs of healthcare professionals and patients, Johnson aims to develop responsible AI systems that strengthen clinical decision-making, improve communication,…\""
+            },
+            {
+              "id": "shivani-agarwal",
+              "score": 0.5445,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"She has also applied machine learning methods in areas such as drug discovery and precision medicine, where reliable predictions can support scientific and medical decision-making.\""
+            },
+            {
+              "id": "oleg-sokolsky",
+              "score": 0.5151,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"His research also explores methods for improving the reliability of AI-assisted medical predictions, helping ensure that computational tools provide dependable information in clinical settings.\""
+            },
+            {
+              "id": "jacob-gardner",
+              "score": 0.4855,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Through this research, Gardner aims to create AI systems that can accelerate discovery across biology, chemistry, medicine and other scientific fields.\""
+            }
+          ],
+          "precision_at_5": 0.4,
+          "hit_at_5": 1.0
+        },
+        "rerank": {
+          "top": [
+            {
+              "id": "eric-eaton",
+              "score": 0.5219,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Working alongside medical researchers, he develops systems that integrate information from medical imaging, video, speech, and patient records to improve clinical understanding and decision-making.\" · Related courses: CIS 1200 (0.16)"
+            },
+            {
+              "id": "kevin-b-johnson",
+              "score": 0.4958,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"By connecting computational innovation with the practical needs of healthcare professionals and patients, Johnson aims to develop responsible AI systems that strengthen clinical decision-making, improve communication,…\" · Related courses: CIS 1200 (0.21)"
+            },
+            {
+              "id": "shivani-agarwal",
+              "score": 0.4787,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"She has also applied machine learning methods in areas such as drug discovery and precision medicine, where reliable predictions can support scientific and medical decision-making.\" · Related courses: CIS 1200 (0.22)"
+            },
+            {
+              "id": "oleg-sokolsky",
+              "score": 0.4774,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"His research also explores methods for improving the reliability of AI-assisted medical predictions, helping ensure that computational tools provide dependable information in clinical settings.\" · Related courses: CIS 1200 (0.33)"
+            },
+            {
+              "id": "mayur-naik",
+              "score": 0.4517,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"His work also explores AI applications in medicine, including models that analyze electrical signals from the heart to predict potential cardiac events and techniques that provide interpretable explanations of…\" · Related courses: CIS 1200 (0.39)"
+            }
+          ],
+          "precision_at_5": 0.2,
+          "hit_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "p07",
+      "kind": "interdisciplinary",
+      "interests": "I'm curious how people think and how computer tools could help them think better, maybe studying how programmers actually use their tools.",
+      "courses": [
+        "CIS 1200",
+        "CIS 1210"
+      ],
+      "relevant": [
+        "andrew-head",
+        "danae-metaxa",
+        "swapneel-sheth"
+      ],
+      "max_precision": 0.6,
+      "matchers": {
+        "tfidf": {
+          "top": [
+            {
+              "id": "benjamin-c-pierce",
+              "score": 0.065,
+              "relevant": false,
+              "explanation": "Shared keywords: programmers, tools, use, help, computer"
+            },
+            {
+              "id": "lyle-ungar",
+              "score": 0.0616,
+              "relevant": false,
+              "explanation": "Shared keywords: actually, people, tools, use"
+            },
+            {
+              "id": "mark-yatskar",
+              "score": 0.0593,
+              "relevant": false,
+              "explanation": "Shared keywords: people, better, use, help, computer"
+            },
+            {
+              "id": "danae-metaxa",
+              "score": 0.0589,
+              "relevant": true,
+              "explanation": "Shared keywords: studying, people, tools, better, computer"
+            },
+            {
+              "id": "andrew-head",
+              "score": 0.053,
+              "relevant": true,
+              "explanation": "Shared keywords: tools help, computer"
+            }
+          ],
+          "precision_at_5": 0.4,
+          "hit_at_5": 1.0
+        },
+        "embedding": {
+          "top": [
+            {
+              "id": "stephanie-weirich",
+              "score": 0.5895,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Creating practical tools that make sophisticated programming techniques easier to use is a recurring theme in Weirich’s research.\""
+            },
+            {
+              "id": "swapneel-sheth",
+              "score": 0.5773,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"His research also explores how collaborative technologies and social interactions can improve software development, making computing tools more engaging, accessible, and responsive to their users.\""
+            },
+            {
+              "id": "joseph-devietti",
+              "score": 0.5531,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Joseph Devietti’s research explores how computer hardware and software can work together to make computing systems faster, more reliable, and easier to program.\""
+            },
+            {
+              "id": "benjamin-c-pierce",
+              "score": 0.553,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Benjamin C. Pierce’s research examines how programming languages and software development tools can make computer programs more reliable, secure, and easier to understand.\""
+            },
+            {
+              "id": "thomas-farmer",
+              "score": 0.5522,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"This interdisciplinary perspective helps students develop a deeper understanding of the technologies underlying modern computers and electronic devices.\""
+            }
+          ],
+          "precision_at_5": 0.2,
+          "hit_at_5": 1.0
+        },
+        "rerank": {
+          "top": [
+            {
+              "id": "stephanie-weirich",
+              "score": 0.5551,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Creating practical tools that make sophisticated programming techniques easier to use is a recurring theme in Weirich’s research.\" · Related courses: CIS 1200 (0.44), CIS 1210 (0.39)"
+            },
+            {
+              "id": "swapneel-sheth",
+              "score": 0.5307,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"His research also explores how collaborative technologies and social interactions can improve software development, making computing tools more engaging, accessible, and responsive to their users.\" · Related courses: CIS 1200 (0.52), CIS 1210 (0.17)"
+            },
+            {
+              "id": "benjamin-c-pierce",
+              "score": 0.5209,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Benjamin C. Pierce’s research examines how programming languages and software development tools can make computer programs more reliable, secure, and easier to understand.\" · Related courses: CIS 1200 (0.46), CIS 1210 (0.33)"
+            },
+            {
+              "id": "joseph-devietti",
+              "score": 0.5156,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Joseph Devietti’s research explores how computer hardware and software can work together to make computing systems faster, more reliable, and easier to program.\" · Related courses: CIS 1210 (0.40), CIS 1200 (0.33)"
+            },
+            {
+              "id": "thomas-farmer",
+              "score": 0.5073,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"This interdisciplinary perspective helps students develop a deeper understanding of the technologies underlying modern computers and electronic devices.\" · Related courses: CIS 1200 (0.41), CIS 1210 (0.24)"
+            }
+          ],
+          "precision_at_5": 0.2,
+          "hit_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "p08",
+      "kind": "vague",
+      "interests": "I really like AI and want to get involved in research, but I'm not sure what area yet.",
+      "courses": [
+        "CIS 1200"
+      ],
+      "relevant": [
+        "chris-callison-burch",
+        "eric-eaton",
+        "eric-wong",
+        "mayur-naik",
+        "surbhi-goel"
+      ],
+      "max_precision": 1.0,
+      "matchers": {
+        "tfidf": {
+          "top": [
+            {
+              "id": "eric-wong",
+              "score": 0.0807,
+              "relevant": true,
+              "explanation": "Shared keywords: area, ai, research"
+            },
+            {
+              "id": "lingjie-liu",
+              "score": 0.0761,
+              "relevant": false,
+              "explanation": "Shared keywords: like, ai, research"
+            },
+            {
+              "id": "mingmin-zhao",
+              "score": 0.0733,
+              "relevant": false,
+              "explanation": "Shared keywords: like, ai, research"
+            },
+            {
+              "id": "danae-metaxa",
+              "score": 0.0732,
+              "relevant": false,
+              "explanation": "Shared keywords: like, ai, research"
+            },
+            {
+              "id": "jiatao-gu",
+              "score": 0.0686,
+              "relevant": false,
+              "explanation": "Shared keywords: area, ai, research"
+            }
+          ],
+          "precision_at_5": 0.2,
+          "hit_at_5": 1.0
+        },
+        "embedding": {
+          "top": [
+            {
+              "id": "surbhi-goel",
+              "score": 0.5288,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"This research helps explain not only what AI systems can do, but also the hidden processes that shape their successes and limitations.\""
+            },
+            {
+              "id": "danae-metaxa",
+              "score": 0.5259,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Drawing on methods from computer science, social science, and design, their research emphasizes human-centered AI—building systems that prioritize fairness, user autonomy, and real-world impact.\""
+            },
+            {
+              "id": "chris-callison-burch",
+              "score": 0.5088,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"This research seeks to improve how AI systems reason, communicate and work with different forms of information.\""
+            },
+            {
+              "id": "jacob-gardner",
+              "score": 0.5044,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"One long-term goal is to help make “self-driving labs” possible: systems where AI proposes new molecules or materials, automated tools test them, and the results are fed back into the model so it can improve its next…\""
+            },
+            {
+              "id": "michael-kearns",
+              "score": 0.5027,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"These advances contribute to the development of AI technologies that are more dependable, accountable, and responsive to societal needs.\""
+            }
+          ],
+          "precision_at_5": 0.4,
+          "hit_at_5": 1.0
+        },
+        "rerank": {
+          "top": [
+            {
+              "id": "danae-metaxa",
+              "score": 0.4704,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Drawing on methods from computer science, social science, and design, their research emphasizes human-centered AI—building systems that prioritize fairness, user autonomy, and real-world impact.\" · Related courses: CIS 1200 (0.25)"
+            },
+            {
+              "id": "surbhi-goel",
+              "score": 0.4644,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"This research helps explain not only what AI systems can do, but also the hidden processes that shape their successes and limitations.\" · Related courses: CIS 1200 (0.21)"
+            },
+            {
+              "id": "osbert-bastani",
+              "score": 0.4628,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Across these projects, he aims to connect advances in machine learning with rigorous computer science techniques so that AI systems can become more useful, dependable and practical in real-world settings.\" · Related courses: CIS 1200 (0.39)"
+            },
+            {
+              "id": "michael-kearns",
+              "score": 0.4609,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"These advances contribute to the development of AI technologies that are more dependable, accountable, and responsive to societal needs.\" · Related courses: CIS 1200 (0.29)"
+            },
+            {
+              "id": "jacob-gardner",
+              "score": 0.4607,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"One long-term goal is to help make “self-driving labs” possible: systems where AI proposes new molecules or materials, automated tools test them, and the results are fed back into the model so it can improve its next…\" · Related courses: CIS 1200 (0.29)"
+            }
+          ],
+          "precision_at_5": 0.2,
+          "hit_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "p09",
+      "kind": "vague",
+      "interests": "Something with data and making an impact.",
+      "courses": [
+        "CIS 1200",
+        "CIS 1600"
+      ],
+      "relevant": [
+        "duncan-j-watts",
+        "ryan-marcus",
+        "susan-b-davidson",
+        "zachary-ives"
+      ],
+      "max_precision": 0.8,
+      "matchers": {
+        "tfidf": {
+          "top": [
+            {
+              "id": "danae-metaxa",
+              "score": 0.0553,
+              "relevant": false,
+              "explanation": "Shared keywords: impact"
+            },
+            {
+              "id": "susan-b-davidson",
+              "score": 0.0316,
+              "relevant": true,
+              "explanation": "Shared keywords: data, making"
+            },
+            {
+              "id": "shivani-agarwal",
+              "score": 0.0301,
+              "relevant": false,
+              "explanation": "Shared keywords: data, making"
+            },
+            {
+              "id": "ryan-marcus",
+              "score": 0.0294,
+              "relevant": true,
+              "explanation": "Shared keywords: data, making"
+            },
+            {
+              "id": "kostas-daniilidis",
+              "score": 0.0267,
+              "relevant": false,
+              "explanation": "Shared keywords: making, data"
+            }
+          ],
+          "precision_at_5": 0.4,
+          "hit_at_5": 1.0
+        },
+        "embedding": {
+          "top": [
+            {
+              "id": "zachary-ives",
+              "score": 0.562,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"These approaches allow researchers to better understand where information originates, how it changes, and how it can be used to support reliable, data-driven decisions.\""
+            },
+            {
+              "id": "sharath-chandra-guntuku",
+              "score": 0.5251,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Bringing together computer science, medicine, psychology, and communication, he seeks to develop methods that make digital data more useful for understanding population health and AI systems more responsive to the…\""
+            },
+            {
+              "id": "susan-b-davidson",
+              "score": 0.4993,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"These advances make sophisticated data analysis more practical while providing greater insight into how results are produced.\""
+            },
+            {
+              "id": "val-b-tannen",
+              "score": 0.4908,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Such advances strengthen the foundations for more accurate, trustworthy, and explainable data management.\""
+            },
+            {
+              "id": "shivani-agarwal",
+              "score": 0.4703,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Across these areas, Agarwal works to develop well-understood algorithms that transform complex data into meaningful and practical insights.\""
+            }
+          ],
+          "precision_at_5": 0.4,
+          "hit_at_5": 1.0
+        },
+        "rerank": {
+          "top": [
+            {
+              "id": "zachary-ives",
+              "score": 0.5097,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"These approaches allow researchers to better understand where information originates, how it changes, and how it can be used to support reliable, data-driven decisions.\" · Related courses: CIS 1600 (0.35), CIS 1200 (0.25)"
+            },
+            {
+              "id": "sharath-chandra-guntuku",
+              "score": 0.4747,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Bringing together computer science, medicine, psychology, and communication, he seeks to develop methods that make digital data more useful for understanding population health and AI systems more responsive to the…\" · Related courses: CIS 1600 (0.29), CIS 1200 (0.26)"
+            },
+            {
+              "id": "val-b-tannen",
+              "score": 0.4724,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Such advances strengthen the foundations for more accurate, trustworthy, and explainable data management.\" · Related courses: CIS 1600 (0.44), CIS 1200 (0.35)"
+            },
+            {
+              "id": "susan-b-davidson",
+              "score": 0.4463,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"These advances make sophisticated data analysis more practical while providing greater insight into how results are produced.\" · Related courses: CIS 1600 (0.27), CIS 1200 (0.19)"
+            },
+            {
+              "id": "duncan-j-watts",
+              "score": 0.4385,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Through this interdisciplinary approach, Watts aims to make the study of human behavior more systematic, predictive, and scientifically rigorous, providing insights that can inform the design of technology,…\" · Related courses: CIS 1600 (0.47), CIS 1200 (0.31)"
+            }
+          ],
+          "precision_at_5": 0.6,
+          "hit_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "p10",
+      "kind": "course-heavy",
+      "interests": "Systems stuff.",
+      "courses": [
+        "CIS 1200",
+        "CIS 1210",
+        "CIS 2400",
+        "CIS 4710",
+        "CIS 1912"
+      ],
+      "relevant": [
+        "benjamin-c-lee",
+        "boon-thau-loo",
+        "joseph-devietti",
+        "josh-fried",
+        "vincent-liu"
+      ],
+      "max_precision": 1.0,
+      "matchers": {
+        "tfidf": {
+          "top": [
+            {
+              "id": "rajeev-alur",
+              "score": 0.0527,
+              "relevant": false,
+              "explanation": "Shared keywords: systems"
+            },
+            {
+              "id": "osbert-bastani",
+              "score": 0.049,
+              "relevant": false,
+              "explanation": "Shared keywords: systems"
+            },
+            {
+              "id": "ryan-marcus",
+              "score": 0.0482,
+              "relevant": false,
+              "explanation": "Shared keywords: systems"
+            },
+            {
+              "id": "eric-wong",
+              "score": 0.0481,
+              "relevant": false,
+              "explanation": "Shared keywords: systems"
+            },
+            {
+              "id": "boon-thau-loo",
+              "score": 0.0461,
+              "relevant": true,
+              "explanation": "Shared keywords: systems"
+            }
+          ],
+          "precision_at_5": 0.2,
+          "hit_at_5": 1.0
+        },
+        "embedding": {
+          "top": [
+            {
+              "id": "andreas-haeberlen",
+              "score": 0.5192,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"He develops techniques that allow distributed systems to detect problems, trace their origins, and recover within predictable time limits.\""
+            },
+            {
+              "id": "oleg-sokolsky",
+              "score": 0.4962,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Oleg Sokolsky’s research focuses on ensuring that computer systems operate safely and reliably, particularly when their decisions affect the physical world.\""
+            },
+            {
+              "id": "osbert-bastani",
+              "score": 0.457,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"A major theme of his work is developing ways to understand, verify and guide the behavior of learning-based systems.\""
+            },
+            {
+              "id": "vincent-liu",
+              "score": 0.4542,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Vincent Liu’s research explores how to make these large-scale systems faster, more reliable, and more cost-effective.\""
+            },
+            {
+              "id": "ryan-marcus",
+              "score": 0.4455,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Across these projects, his goal is to create computing systems that can tune and improve themselves over time, making data infrastructure more efficient, practical and responsive for the people and organizations that…\""
+            }
+          ],
+          "precision_at_5": 0.2,
+          "hit_at_5": 1.0
+        },
+        "rerank": {
+          "top": [
+            {
+              "id": "andreas-haeberlen",
+              "score": 0.4804,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"He develops techniques that allow distributed systems to detect problems, trace their origins, and recover within predictable time limits.\" · Related courses: CIS 4710 (0.47), CIS 2400 (0.33)"
+            },
+            {
+              "id": "oleg-sokolsky",
+              "score": 0.4637,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Oleg Sokolsky’s research focuses on ensuring that computer systems operate safely and reliably, particularly when their decisions affect the physical world.\" · Related courses: CIS 2400 (0.41), CIS 4710 (0.39)"
+            },
+            {
+              "id": "joseph-devietti",
+              "score": 0.4444,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Joseph Devietti’s research explores how computer hardware and software can work together to make computing systems faster, more reliable, and easier to program.\" · Related courses: CIS 4710 (0.62), CIS 2400 (0.57)"
+            },
+            {
+              "id": "ryan-marcus",
+              "score": 0.4361,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Across these projects, his goal is to create computing systems that can tune and improve themselves over time, making data infrastructure more efficient, practical and responsive for the people and organizations that…\" · Related courses: CIS 4710 (0.46), CIS 2400 (0.43)"
+            },
+            {
+              "id": "osbert-bastani",
+              "score": 0.4346,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"A major theme of his work is developing ways to understand, verify and guide the behavior of learning-based systems.\" · Related courses: CIS 2400 (0.42), CIS 1200 (0.39)"
+            }
+          ],
+          "precision_at_5": 0.2,
+          "hit_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "p11",
+      "kind": "course-heavy",
+      "interests": "Mostly interested in what I've liked in class.",
+      "courses": [
+        "CIS 1200",
+        "CIS 1210",
+        "CIS 3200",
+        "CIS 4190",
+        "CIS 4500"
+      ],
+      "relevant": [
+        "michael-kearns",
+        "ryan-marcus",
+        "shivani-agarwal",
+        "surbhi-goel",
+        "zachary-ives"
+      ],
+      "max_precision": 1.0,
+      "matchers": {
+        "tfidf": {
+          "top": [
+            {
+              "id": "jiatao-gu",
+              "score": 0.0646,
+              "relevant": false,
+              "explanation": "Shared keywords: interested"
+            },
+            {
+              "id": "aaron-roth",
+              "score": 0.0,
+              "relevant": false,
+              "explanation": "No shared keywords with your interests"
+            },
+            {
+              "id": "andreas-haeberlen",
+              "score": 0.0,
+              "relevant": false,
+              "explanation": "No shared keywords with your interests"
+            },
+            {
+              "id": "andrew-head",
+              "score": 0.0,
+              "relevant": false,
+              "explanation": "No shared keywords with your interests"
+            },
+            {
+              "id": "anindya-de",
+              "score": 0.0,
+              "relevant": false,
+              "explanation": "No shared keywords with your interests"
+            }
+          ],
+          "precision_at_5": 0.0,
+          "hit_at_5": 0.0
+        },
+        "embedding": {
+          "top": [
+            {
+              "id": "swapneel-sheth",
+              "score": 0.344,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"His recent work explores strategies for supporting students who take on instructional roles, creating opportunities for deeper engagement with computer science concepts.\""
+            },
+            {
+              "id": "andrew-head",
+              "score": 0.332,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"His group tries to take some of the most complex information that comes up in technical tasks and distill it into forms that are easier to digest and explore.\""
+            },
+            {
+              "id": "thomas-farmer",
+              "score": 0.3274,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"This interdisciplinary perspective helps students develop a deeper understanding of the technologies underlying modern computers and electronic devices.\""
+            },
+            {
+              "id": "jean-gallier",
+              "score": 0.3222,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"His publications, including several books coauthored with Jocelyn Quaintance, examine linear algebra, optimization, topology, harmonic analysis, and representation theory.\""
+            },
+            {
+              "id": "shivani-agarwal",
+              "score": 0.3175,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Her broader research includes ranking, preference learning, and choice modeling, where algorithms learn from comparisons, preferences, and decisions among alternatives.\""
+            }
+          ],
+          "precision_at_5": 0.2,
+          "hit_at_5": 1.0
+        },
+        "rerank": {
+          "top": [
+            {
+              "id": "swapneel-sheth",
+              "score": 0.3428,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"His recent work explores strategies for supporting students who take on instructional roles, creating opportunities for deeper engagement with computer science concepts.\" · Related courses: CIS 1200 (0.52), CIS 3200 (0.40)"
+            },
+            {
+              "id": "jean-gallier",
+              "score": 0.3362,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"His publications, including several books coauthored with Jocelyn Quaintance, examine linear algebra, optimization, topology, harmonic analysis, and representation theory.\" · Related courses: CIS 4190 (0.47), CIS 3200 (0.46)"
+            },
+            {
+              "id": "thomas-farmer",
+              "score": 0.3282,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"This interdisciplinary perspective helps students develop a deeper understanding of the technologies underlying modern computers and electronic devices.\" · Related courses: CIS 1200 (0.41), CIS 3200 (0.36)"
+            },
+            {
+              "id": "shivani-agarwal",
+              "score": 0.3215,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Her broader research includes ranking, preference learning, and choice modeling, where algorithms learn from comparisons, preferences, and decisions among alternatives.\" · Related courses: CIS 4190 (0.50), CIS 3200 (0.39)"
+            },
+            {
+              "id": "andrew-head",
+              "score": 0.3144,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"His group tries to take some of the most complex information that comes up in technical tasks and distill it into forms that are easier to digest and explore.\" · Related courses: CIS 3200 (0.34), CIS 1200 (0.29)"
+            }
+          ],
+          "precision_at_5": 0.2,
+          "hit_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "p12",
+      "kind": "niche",
+      "interests": "I want to work on programming languages and tools that can prove a program is correct before it ever runs.",
+      "courses": [
+        "CIS 1200",
+        "CIS 1600"
+      ],
+      "relevant": [
+        "benjamin-c-pierce",
+        "michael-hicks",
+        "rajeev-alur",
+        "stephan-a-zdancewic",
+        "stephanie-weirich"
+      ],
+      "max_precision": 1.0,
+      "matchers": {
+        "tfidf": {
+          "top": [
+            {
+              "id": "benjamin-c-pierce",
+              "score": 0.1225,
+              "relevant": true,
+              "explanation": "Shared keywords: work programming, prove, correct, program, programming languages"
+            },
+            {
+              "id": "stephan-a-zdancewic",
+              "score": 0.0962,
+              "relevant": true,
+              "explanation": "Shared keywords: prove, correct, program, programming languages, tools"
+            },
+            {
+              "id": "stephanie-weirich",
+              "score": 0.0949,
+              "relevant": true,
+              "explanation": "Shared keywords: programming languages, program, tools, work"
+            },
+            {
+              "id": "osbert-bastani",
+              "score": 0.0632,
+              "relevant": false,
+              "explanation": "Shared keywords: programming languages, program, tools, work"
+            },
+            {
+              "id": "joseph-devietti",
+              "score": 0.0592,
+              "relevant": false,
+              "explanation": "Shared keywords: programming languages, program, tools, work"
+            }
+          ],
+          "precision_at_5": 0.6,
+          "hit_at_5": 1.0
+        },
+        "embedding": {
+          "top": [
+            {
+              "id": "jean-gallier",
+              "score": 0.6604,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"His earlier research addressed automated theorem proving, program verification, and methods for determining whether computer programs behave correctly.\""
+            },
+            {
+              "id": "stephanie-weirich",
+              "score": 0.6368,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"By developing mathematical proofs that can be checked using specialized software, she helps establish stronger guarantees about the behavior of programming languages and the programs written in them.\""
+            },
+            {
+              "id": "stephan-a-zdancewic",
+              "score": 0.5951,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"His work spans programming language theory, computer security, compiler design, and formal verification, with an emphasis on developing methods that establish whether programs behave as intended.\""
+            },
+            {
+              "id": "michael-hicks",
+              "score": 0.5896,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"His research demonstrates how formal verification, which uses mathematical methods to establish that software satisfies specific requirements, can be combined with practical testing to produce secure systems at scale.\""
+            },
+            {
+              "id": "sebastian-angel-2",
+              "score": 0.5839,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"This includes privacy-enhancing tools such as zero-knowledge proofs, which make it possible to confirm claims without exposing sensitive information, along with formal techniques for checking whether complicated…\""
+            }
+          ],
+          "precision_at_5": 0.6,
+          "hit_at_5": 1.0
+        },
+        "rerank": {
+          "top": [
+            {
+              "id": "jean-gallier",
+              "score": 0.6162,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"His earlier research addressed automated theorem proving, program verification, and methods for determining whether computer programs behave correctly.\" · Related courses: CIS 1600 (0.55), CIS 1200 (0.33)"
+            },
+            {
+              "id": "stephanie-weirich",
+              "score": 0.5937,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"By developing mathematical proofs that can be checked using specialized software, she helps establish stronger guarantees about the behavior of programming languages and the programs written in them.\" · Related courses: CIS 1200 (0.44), CIS 1600 (0.40)"
+            },
+            {
+              "id": "stephan-a-zdancewic",
+              "score": 0.5696,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"His work spans programming language theory, computer security, compiler design, and formal verification, with an emphasis on developing methods that establish whether programs behave as intended.\" · Related courses: CIS 1200 (0.51), CIS 1600 (0.43)"
+            },
+            {
+              "id": "benjamin-c-pierce",
+              "score": 0.5595,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"His recent research explores techniques that allow developers to use a common set of specifications to test programs, monitor their behavior, and formally prove that they meet essential requirements.\" · Related courses: CIS 1600 (0.52), CIS 1200 (0.46)"
+            },
+            {
+              "id": "michael-hicks",
+              "score": 0.5552,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"His research demonstrates how formal verification, which uses mathematical methods to establish that software satisfies specific requirements, can be combined with practical testing to produce secure systems at scale.\" · Related courses: CIS 1600 (0.46), CIS 1200 (0.38)"
+            }
+          ],
+          "precision_at_5": 0.8,
+          "hit_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "p13",
+      "kind": "niche",
+      "interests": "I'm fascinated by quantum computers and new kinds of hardware, and want to help build the compilers and systems software that make them programmable.",
+      "courses": [
+        "CIS 1200",
+        "CIS 1600"
+      ],
+      "relevant": [
+        "benjamin-c-lee",
+        "gushu-li",
+        "joseph-devietti"
+      ],
+      "max_precision": 0.6,
+      "matchers": {
+        "tfidf": {
+          "top": [
+            {
+              "id": "gushu-li",
+              "score": 0.1605,
+              "relevant": true,
+              "explanation": "Shared keywords: compilers, quantum computers, programmable, hardware, software"
+            },
+            {
+              "id": "jonathan-m-smith",
+              "score": 0.0792,
+              "relevant": false,
+              "explanation": "Shared keywords: quantum, programmable, new, computers, software"
+            },
+            {
+              "id": "josh-fried",
+              "score": 0.0555,
+              "relevant": false,
+              "explanation": "Shared keywords: hardware, new, software, build, make"
+            },
+            {
+              "id": "benjamin-c-pierce",
+              "score": 0.0523,
+              "relevant": false,
+              "explanation": "Shared keywords: systems software, build, help, make"
+            },
+            {
+              "id": "stephan-a-zdancewic",
+              "score": 0.047,
+              "relevant": false,
+              "explanation": "Shared keywords: quantum, software, build, computers, new"
+            }
+          ],
+          "precision_at_5": 0.2,
+          "hit_at_5": 1.0
+        },
+        "embedding": {
+          "top": [
+            {
+              "id": "gushu-li",
+              "score": 0.6787,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Gushu Li develops the software and systems foundations needed to make quantum computers scalable, reliable, and programmable.\""
+            },
+            {
+              "id": "stephan-a-zdancewic",
+              "score": 0.5569,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"His recent publications extend these techniques to complex computing systems, including robotic control software, parallel programs, and quantum error correction.\""
+            },
+            {
+              "id": "thomas-farmer",
+              "score": 0.4716,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"At Penn Engineering, he brings together computer architecture, digital logic, and programming to demonstrate how computers process information, manage memory, and execute instructions.\""
+            },
+            {
+              "id": "joseph-devietti",
+              "score": 0.4636,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Specializing in computer architecture and parallel computing, he designs systems that leverage the speed and abundant parallelism of hardware with the flexibility of software runtime systems and programming languages.\""
+            },
+            {
+              "id": "jonathan-m-smith",
+              "score": 0.4339,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"This approach offers a potential path toward a scalable quantum internet without requiring entirely new communication infrastructure.\""
+            }
+          ],
+          "precision_at_5": 0.4,
+          "hit_at_5": 1.0
+        },
+        "rerank": {
+          "top": [
+            {
+              "id": "gushu-li",
+              "score": 0.6077,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Gushu Li develops the software and systems foundations needed to make quantum computers scalable, reliable, and programmable.\" · Related courses: CIS 1200 (0.33), CIS 1600 (0.32)"
+            },
+            {
+              "id": "stephan-a-zdancewic",
+              "score": 0.5391,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"His recent publications extend these techniques to complex computing systems, including robotic control software, parallel programs, and quantum error correction.\" · Related courses: CIS 1200 (0.51), CIS 1600 (0.43)"
+            },
+            {
+              "id": "thomas-farmer",
+              "score": 0.4618,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"At Penn Engineering, he brings together computer architecture, digital logic, and programming to demonstrate how computers process information, manage memory, and execute instructions.\" · Related courses: CIS 1600 (0.43), CIS 1200 (0.41)"
+            },
+            {
+              "id": "joseph-devietti",
+              "score": 0.4403,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Specializing in computer architecture and parallel computing, he designs systems that leverage the speed and abundant parallelism of hardware with the flexibility of software runtime systems and programming languages.\" · Related courses: CIS 1600 (0.36), CIS 1200 (0.33)"
+            },
+            {
+              "id": "jean-gallier",
+              "score": 0.4278,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Gallier has also made significant contributions to computational logic and the foundations of programming languages.\" · Related courses: CIS 1600 (0.55), CIS 1200 (0.33)"
+            }
+          ],
+          "precision_at_5": 0.4,
+          "hit_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "p14",
+      "kind": "applied",
+      "interests": "I want to use AI to understand public health from social media, like tracking how people talk about mental health or wellbeing online.",
+      "courses": [
+        "CIS 1200"
+      ],
+      "relevant": [
+        "duncan-j-watts",
+        "lyle-ungar",
+        "sharath-chandra-guntuku"
+      ],
+      "max_precision": 0.6,
+      "matchers": {
+        "tfidf": {
+          "top": [
+            {
+              "id": "sharath-chandra-guntuku",
+              "score": 0.2576,
+              "relevant": true,
+              "explanation": "Shared keywords: public health, mental health, online, social media, ai"
+            },
+            {
+              "id": "danae-metaxa",
+              "score": 0.1126,
+              "relevant": false,
+              "explanation": "Shared keywords: like, online, social media, people, ai"
+            },
+            {
+              "id": "duncan-j-watts",
+              "score": 0.1117,
+              "relevant": true,
+              "explanation": "Shared keywords: public, people, social media, understand"
+            },
+            {
+              "id": "lyle-ungar",
+              "score": 0.0731,
+              "relevant": true,
+              "explanation": "Shared keywords: people, mental, social media, ai, use"
+            },
+            {
+              "id": "mingmin-zhao",
+              "score": 0.0587,
+              "relevant": false,
+              "explanation": "Shared keywords: like, health, mental, people, ai"
+            }
+          ],
+          "precision_at_5": 0.6,
+          "hit_at_5": 1.0
+        },
+        "embedding": {
+          "top": [
+            {
+              "id": "sharath-chandra-guntuku",
+              "score": 0.6293,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Guntuku also investigates how AI can support public health communication.\""
+            },
+            {
+              "id": "insup-lee",
+              "score": 0.5562,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"His recent work also explores how wearable sensors and artificial intelligence can help identify health and behavioral patterns, supporting more personalized care and independent living for older adults.\""
+            },
+            {
+              "id": "danae-metaxa",
+              "score": 0.5375,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Recent projects examine topics like how social media algorithms influence perceptions of news, how targeted ads represent (or misrepresent) different identities, and how generative AI can introduce new forms of harm or…\""
+            },
+            {
+              "id": "oleg-sokolsky",
+              "score": 0.5033,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"More recent collaborations investigate how wearable sensors and artificial intelligence can identify behavioral and health-related patterns, including indicators of loneliness among older adults.\""
+            },
+            {
+              "id": "lyle-ungar",
+              "score": 0.5031,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"His group builds tools that analyze social media, clinical data, and conversations to uncover the drivers of physical and mental well-being and how they vary across cultures.\""
+            }
+          ],
+          "precision_at_5": 0.4,
+          "hit_at_5": 1.0
+        },
+        "rerank": {
+          "top": [
+            {
+              "id": "sharath-chandra-guntuku",
+              "score": 0.5545,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Guntuku also investigates how AI can support public health communication.\" · Related courses: CIS 1200 (0.26)"
+            },
+            {
+              "id": "insup-lee",
+              "score": 0.505,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"His recent work also explores how wearable sensors and artificial intelligence can help identify health and behavioral patterns, supporting more personalized care and independent living for older adults.\" · Related courses: CIS 1200 (0.30)"
+            },
+            {
+              "id": "danae-metaxa",
+              "score": 0.4797,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"Recent projects examine topics like how social media algorithms influence perceptions of news, how targeted ads represent (or misrepresent) different identities, and how generative AI can introduce new forms of harm or…\" · Related courses: CIS 1200 (0.25)"
+            },
+            {
+              "id": "oleg-sokolsky",
+              "score": 0.468,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"More recent collaborations investigate how wearable sensors and artificial intelligence can identify behavioral and health-related patterns, including indicators of loneliness among older adults.\" · Related courses: CIS 1200 (0.33)"
+            },
+            {
+              "id": "lyle-ungar",
+              "score": 0.4413,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"His group builds tools that analyze social media, clinical data, and conversations to uncover the drivers of physical and mental well-being and how they vary across cultures.\" · Related courses: CIS 1200 (0.19)"
+            }
+          ],
+          "precision_at_5": 0.4,
+          "hit_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "p15",
+      "kind": "applied",
+      "interests": "I'm interested in making AI systems more trustworthy, so they're robust, fair, and behave the way we expect even in weird situations.",
+      "courses": [
+        "CIS 1200",
+        "CIS 4190"
+      ],
+      "relevant": [
+        "aaron-roth",
+        "eric-wong",
+        "mark-yatskar",
+        "michael-kearns",
+        "osbert-bastani",
+        "surbhi-goel"
+      ],
+      "max_precision": 1.0,
+      "matchers": {
+        "tfidf": {
+          "top": [
+            {
+              "id": "surbhi-goel",
+              "score": 0.0969,
+              "relevant": true,
+              "explanation": "Shared keywords: systems trustworthy, making ai, ai systems, behave"
+            },
+            {
+              "id": "osbert-bastani",
+              "score": 0.0748,
+              "relevant": true,
+              "explanation": "Shared keywords: making ai, behave, ai systems, trustworthy"
+            },
+            {
+              "id": "jiatao-gu",
+              "score": 0.0733,
+              "relevant": false,
+              "explanation": "Shared keywords: interested, fair, behave, ai systems"
+            },
+            {
+              "id": "mark-yatskar",
+              "score": 0.0653,
+              "relevant": true,
+              "explanation": "Shared keywords: fair, ai systems, robust"
+            },
+            {
+              "id": "eric-wong",
+              "score": 0.0618,
+              "relevant": true,
+              "explanation": "Shared keywords: robust, behave, ai systems, trustworthy"
+            }
+          ],
+          "precision_at_5": 0.8,
+          "hit_at_5": 1.0
+        },
+        "embedding": {
+          "top": [
+            {
+              "id": "aaron-roth",
+              "score": 0.6606,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"By studying how algorithms behave under different constraints and how their decisions influence human behavior, Roth seeks to establish stronger mathematical guarantees for trustworthy AI.\""
+            },
+            {
+              "id": "rajeev-alur",
+              "score": 0.6575,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"His recent work addresses the development of trustworthy artificial intelligence and autonomous systems, including systems that use machine learning to make decisions in safety-critical settings.\""
+            },
+            {
+              "id": "oleg-sokolsky",
+              "score": 0.6249,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"His recent research explores techniques for monitoring machine learning models, identifying potentially unsafe decisions, and verifying that AI-powered systems continue to meet essential requirements.\""
+            },
+            {
+              "id": "eric-wong",
+              "score": 0.6019,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"By combining theoretical insights with practical tools, his research helps move AI toward safer deployment in real-world settings, supporting systems that are robust, predictable, and secure.\""
+            },
+            {
+              "id": "mark-yatskar",
+              "score": 0.6013,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Together, these research directions point toward a central challenge in modern computer science: building AI systems that can learn from people and the world while remaining robust, transparent and fair.\""
+            }
+          ],
+          "precision_at_5": 0.6,
+          "hit_at_5": 1.0
+        },
+        "rerank": {
+          "top": [
+            {
+              "id": "rajeev-alur",
+              "score": 0.6095,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"His recent work addresses the development of trustworthy artificial intelligence and autonomous systems, including systems that use machine learning to make decisions in safety-critical settings.\" · Related courses: CIS 4190 (0.49), CIS 1200 (0.35)"
+            },
+            {
+              "id": "aaron-roth",
+              "score": 0.5947,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"By studying how algorithms behave under different constraints and how their decisions influence human behavior, Roth seeks to establish stronger mathematical guarantees for trustworthy AI.\" · Related courses: CIS 4190 (0.42), CIS 1200 (0.25)"
+            },
+            {
+              "id": "oleg-sokolsky",
+              "score": 0.5729,
+              "relevant": false,
+              "explanation": "Closest research sentence: \"His recent research explores techniques for monitoring machine learning models, identifying potentially unsafe decisions, and verifying that AI-powered systems continue to meet essential requirements.\" · Related courses: CIS 4190 (0.40), CIS 1200 (0.33)"
+            },
+            {
+              "id": "osbert-bastani",
+              "score": 0.5444,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Osbert Bastani’s research lies at the intersection of machine learning and programming languages, with a particular focus on building trustworthy artificial intelligence systems.\" · Related courses: CIS 4190 (0.52), CIS 1200 (0.39)"
+            },
+            {
+              "id": "mark-yatskar",
+              "score": 0.5425,
+              "relevant": true,
+              "explanation": "Closest research sentence: \"Together, these research directions point toward a central challenge in modern computer science: building AI systems that can learn from people and the world while remaining robust, transparent and fair.\" · Related courses: CIS 4190 (0.36), CIS 1200 (0.25)"
+            }
+          ],
+          "precision_at_5": 0.6,
+          "hit_at_5": 1.0
+        }
+      }
+    }
+  ]
+}

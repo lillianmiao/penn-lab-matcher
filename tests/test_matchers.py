@@ -231,3 +231,93 @@ def test_real_model_ranks_paraphrase(tmp_path):
     m = EmbeddingMatcher(CORPUS, cache_dir=tmp_path)
     assert m.match(Profile("chatbots and text generation"), k=1)[0].faculty_id == "nlp"
     assert m.match(Profile("keeping hackers out of computers"), k=1)[0].faculty_id == "security"
+
+
+# --- course-overlap re-ranker ---------------------------------------------------------------
+
+from src.matchers.rerank import RerankMatcher, is_topical  # noqa: E402
+
+COURSES = {
+    "CIS 1200": {"code": "CIS 1200", "title": "Programming", "description": "Intro programming in Java."},
+    "CIS 4300": {"code": "CIS 4300", "title": "Language", "description": "Natural language processing and machine translation."},
+    "CIS 5810": {"code": "CIS 5810", "title": "Vision", "description": "Computer vision: recognize objects in images and video."},
+    "CIS 4500": {"code": "CIS 4500", "title": "Crypto", "description": "Cryptography for secure messaging."},
+    "CIS 1912": {"code": "CIS 1912", "title": "DevOps", "description": "Cryptography vulnerabilities operating systems."},
+    "CIS 4000": {"code": "CIS 4000", "title": "Senior Project", "description": "Cryptography vulnerabilities protocols."},
+}
+
+
+@pytest.fixture
+def rerank(tmp_path):
+    emb = EmbeddingMatcher(CORPUS, encoder=HashEncoder(), cache_dir=tmp_path)
+    return RerankMatcher(emb, COURSES, alpha=0.8, top_n=4)
+
+
+@pytest.mark.parametrize(
+    "code,expected",
+    [("CIS 1200", True), ("CIS 3980", True), ("CIS 4190", True), ("CIS 1901", False), ("CIS 1990", False),
+     ("CIS 3990", False), ("CIS 4000", False), ("CIS 4010", False), ("CIS 4100", False), ("CIS 4110", False),
+     ("CIS 4970", False), ("CIS 4980", False), ("MATH 1400", False)],
+)
+def test_is_topical(code, expected):
+    assert is_topical(code) is expected
+
+
+def test_rerank_excludes_non_topical_courses(rerank):
+    assert "CIS 1912" in rerank.excluded_codes and "CIS 4000" in rerank.excluded_codes
+    p = Profile("algorithms", courses=("CIS 1912", "CIS 4000", "CIS 4500"))
+    assert rerank.topical_courses(p) == ["CIS 4500"]
+
+
+def test_rerank_score_formula(rerank):
+    p = Profile("objects in images", courses=("CIS 4500",))
+    for m in rerank.match(p, k=4):
+        e = m.evidence
+        assert m.score == pytest.approx(0.8 * e["embedding_score"] + 0.2 * e["course_overlap"], abs=1e-6)
+
+
+def test_courses_can_reorder_close_calls(tmp_path):
+    emb = EmbeddingMatcher(CORPUS, encoder=HashEncoder(), cache_dir=tmp_path)
+    p_crypto = Profile("research", courses=("CIS 4500",))  # interests match nobody well: near-tie
+    courses_only = RerankMatcher(emb, COURSES, alpha=0.0, top_n=4)
+    assert courses_only.match(p_crypto, k=1)[0].faculty_id == "security"
+
+
+def test_rerank_alpha_one_equals_embedding_order(tmp_path):
+    emb = EmbeddingMatcher(CORPUS, encoder=HashEncoder(), cache_dir=tmp_path)
+    p = Profile("language models", courses=("CIS 4500", "CIS 5810"))
+    assert ids(RerankMatcher(emb, COURSES, alpha=1.0, top_n=4).match(p, k=4)) == ids(emb.match(p, k=4))
+
+
+def test_rerank_without_topical_courses_keeps_embedding_order(rerank):
+    p = Profile("language models", courses=("CIS 1912",))
+    matches = rerank.match(p, k=4)
+    assert ids(matches) == ids(rerank.embedding.match(p, k=4))
+    assert "No topical courses" in matches[0].explanation
+    assert matches[0].evidence["course_overlap"] is None
+
+
+def test_rerank_only_reorders_top_n(tmp_path):
+    emb = EmbeddingMatcher(CORPUS, encoder=HashEncoder(), cache_dir=tmp_path)
+    p = Profile("language models", courses=("CIS 4500",))
+    top2 = set(ids(emb.match(p, k=2)))
+    assert set(ids(RerankMatcher(emb, COURSES, alpha=0.0, top_n=2).match(p, k=5))) == top2
+
+
+def test_rerank_explanation_names_related_courses(rerank):
+    top = rerank.match(Profile("machine translation", courses=("CIS 4300", "CIS 4500")), k=1)[0]
+    assert top.faculty_id == "nlp"
+    assert "Related courses: CIS 4300" in top.explanation
+    assert top.evidence["related_courses"][0][0] == "CIS 4300"
+
+
+def test_rerank_rejects_bad_alpha(tmp_path):
+    emb = EmbeddingMatcher(CORPUS, encoder=HashEncoder(), cache_dir=tmp_path)
+    with pytest.raises(ValueError):
+        RerankMatcher(emb, COURSES, alpha=1.5)
+
+
+def test_rerank_default_alpha_is_point_eight(tmp_path, monkeypatch):
+    monkeypatch.delenv("RERANK_ALPHA", raising=False)
+    emb = EmbeddingMatcher(CORPUS, encoder=HashEncoder(), cache_dir=tmp_path)
+    assert RerankMatcher(emb, COURSES).alpha == 0.8
