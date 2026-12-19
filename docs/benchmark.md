@@ -87,7 +87,7 @@ Each metric is computed per profile, then averaged over the 15 profiles.
 
 ## Label freeze
 
-- Commit: _(not frozen yet)_
+- Commit: `80e822076c2861b4e22c92f059b2302bb0d58261` (2026-12-19). `data/profiles.json` as of this commit is the label set all results are reported on.
 
 ## Label changes
 
