@@ -8,7 +8,7 @@ that matched and whether they take undergrads.
 **Stack:** Python 3.13 · requests + BeautifulSoup · scikit-learn · sentence-transformers (`all-MiniLM-L6-v2`) ·
 Streamlit · pytest + ruff · GitHub Actions
 
-**Live demo:** _coming soon_ <!-- TODO: replace with the Streamlit Community Cloud URL -->
+**Live demo:** https://penn-lab-matcher.streamlit.app/
 
 | Search | Results |
 |---|---|
