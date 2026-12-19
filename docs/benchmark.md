@@ -83,7 +83,7 @@ Each metric is computed per profile, then averaged over the 15 profiles.
 
 ## Re-ranker tuning
 
-To be decided: a fixed α chosen in advance, or leave-one-out tuning across the 15 profiles. Either way, α is never tuned on the same profiles it is reported on.
+**Fixed α = 0.8, chosen a priori** (before any matcher was run). The re-ranker scores the embedding top 20 as `0.8 · embedding_sim + 0.2 · course_overlap`. α is not tuned on these profiles, so all 15 are used for reporting. Any other α tried later is reported only as a sensitivity check.
 
 ## Label freeze
 
