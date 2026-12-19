@@ -140,8 +140,7 @@ CI runs ruff and the fast tests on every push and pull request.
 - **Snapshot staleness.** Faculty text, undergrad status and courses are snapshots from November 2026. Faculty join,
   leave and change direction, and group pages change.
 - **Small eval set.** 15 profiles; the confidence intervals overlap, so the matcher ranking is not settled.
-- **Labels.** Relevance labels were drafted with an LLM and then reviewed and edited by me, a single labeler.
-  They reflect one person's judgment.
+- **Single labeler.** Relevance labels come from one labeler, so they reflect one person's judgment.
 - **CIS only.** Only the 57 primary CIS faculty with a CIS profile page. Secondary-appointment faculty and other
   departments aren't included.
 - **No lab names.** CIS profiles don't list lab names or lab pages, so results link to the faculty profile and
