@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from src.app_logic import load_undergrad, ranked_results, snapshot_dates, undergrad_status
+from src.app_logic import is_weak_match, load_undergrad, ranked_results, snapshot_dates, undergrad_status
 from src.matchers.base import Match, Profile
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -62,6 +62,13 @@ def test_filter_reaches_past_rank_five():
     assert [r.faculty_id for r in out] == ["d"]
 
 
+def test_weak_match_threshold_is_per_matcher():
+    assert is_weak_match("embedding", 0.33) and not is_weak_match("embedding", 0.45)
+    assert is_weak_match("rerank", 0.39) and not is_weak_match("rerank", 0.40)
+    assert is_weak_match("tfidf", 0.0) and not is_weak_match("tfidf", 0.06)
+    assert not is_weak_match("unknown-matcher", 0.0)
+
+
 def test_real_data_loads():
     status = load_undergrad(ROOT / "data/undergrad_status.json")
     assert len(status) == 57
@@ -82,3 +89,17 @@ def test_app_runs_end_to_end():
     at.button(key="find").click().run()
     assert not at.exception
     assert len([m for m in at.markdown if m.value.startswith("### ")]) == 5
+
+
+@pytest.mark.slow
+def test_app_flags_weak_matches_and_nests_courses_in_advanced():
+    from streamlit.testing.v1 import AppTest
+
+    at = AppTest.from_file(str(ROOT / "app.py"), default_timeout=120)
+    at.run()
+    advanced = at.expander[0]
+    assert advanced.label == "Advanced" and len(advanced.multiselect) == 1  # course picker lives in Advanced
+    at.text_area[0].input("medieval French poetry")  # off-topic: all 5 score < 0.2.run()
+    at.button(key="find").click().run()
+    assert not at.exception
+    assert sum("weaker match" in m.value for m in at.markdown) == 5

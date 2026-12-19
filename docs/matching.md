@@ -60,6 +60,27 @@ unmodified.
 - If a student has no topical courses, the re-ranker keeps the embedding order.
 - **Explanation:** the embedding sentence, plus the student's courses closest to that faculty member's research.
 
+## "Weaker match" label (app display only)
+
+The app adds a subtle "weaker match" note to a result card when its score falls below a per-matcher threshold
+(`WEAK_MATCH_THRESHOLDS` in [`src/app_logic.py`](../src/app_logic.py)).
+
+- **Display only.** It does not change scores, ranking or which faculty are shown. The matchers and the eval
+  never read it, so it has no effect on any benchmark number.
+- **How the thresholds were picked:** from the distribution of top-5 scores across the 15 benchmark profiles
+  (75 results per matcher), looking at score values only, not relevance labels.
+
+  | Matcher | Top-5 scores on the benchmark | Threshold |
+  |---|---|---|
+  | Embedding | 5 results ≤ 0.344 (all from p11, the vague, course-heavy profile); the other 70 are ≥ 0.434 | **0.40**, in the gap |
+  | Re-rank | Same split: ≤ 0.343, then ≥ 0.428 | **0.40** |
+  | TF-IDF | 0.00 to 0.26, no gap; 10th percentile ≈ 0.033 | **0.035** |
+
+- **Not a relevance cut-off.** Relevant and non-relevant results have similar scores (embedding: mean 0.54 vs
+  0.51), so a score above the threshold doesn't mean the match is good. The label only says this result is less
+  similar to the student's text than almost all results for the benchmark's student-style queries.
+  Off-topic queries ("medieval French poetry") score below 0.2, so every card is flagged.
+
 ## Limitations
 
 - **Scores are driven by each faculty member's single best sentence.** The embedding and re-rank matchers

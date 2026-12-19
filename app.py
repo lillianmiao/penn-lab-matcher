@@ -10,7 +10,7 @@ from pathlib import Path
 
 import streamlit as st
 
-from src.app_logic import RESULTS_SHOWN, load_undergrad, ranked_results, snapshot_dates
+from src.app_logic import RESULTS_SHOWN, is_weak_match, load_undergrad, ranked_results, snapshot_dates
 from src.matchers.base import Profile, load_faculty
 from src.matchers.embedding import EmbeddingMatcher
 from src.matchers.rerank import RerankMatcher, load_courses
@@ -57,7 +57,7 @@ def md(text: str) -> str:
     return text.replace("$", "\\$")
 
 
-def render_card(rank: int, match, faculty, status) -> None:
+def render_card(rank: int, match, faculty, status, weak: bool) -> None:
     with st.container(border=True):
         st.markdown(f"### {rank}. {md(faculty.name)}")
         st.caption(md(faculty.title or "Faculty, Computer and Information Science"))
@@ -65,7 +65,10 @@ def render_card(rank: int, match, faculty, status) -> None:
         with left:
             st.badge(status.label, color=status.color)
         with right:
-            st.markdown(f"<div style='text-align:right'>Match score <b>{match.score:.2f}</b></div>",
+            weak_note = (" <span style='opacity:0.6' title='Lower similarity than most results for typical "
+                         "student interests. Check the matched sentence before reaching out.'>· weaker match</span>"
+                         if weak else "")
+            st.markdown(f"<div style='text-align:right'>Match score <b>{match.score:.2f}</b>{weak_note}</div>",
                         unsafe_allow_html=True)
         st.markdown(f"**Why this matched:** {md(match.explanation)}")
 
@@ -107,13 +110,6 @@ def main() -> None:
     )
     st.caption("Describe 1–2 topics you're curious about — more detail gives better matches.")
 
-    selected_courses = st.multiselect(
-        "CIS courses you've taken (optional)",
-        options=sorted(courses),
-        format_func=lambda c: f"{c} — {courses[c]['title']}",
-        help="Used by the course re-rank matcher (under Advanced).",
-    )
-
     only_undergrads = st.toggle(
         "Show only faculty who take undergrads",
         value=False,
@@ -129,8 +125,17 @@ def main() -> None:
             help="Embedding similarity tied the course re-rank on our 15-profile benchmark and is simpler, "
             "so it's the default. TF-IDF is the keyword baseline.",
         )
+        selected_courses = st.multiselect(
+            "CIS courses you've taken (optional)",
+            options=sorted(courses),
+            format_func=lambda c: f"{c} — {courses[c]['title']}",
+            help="Only the course re-rank method uses these: it nudges up faculty whose research is close to "
+            "your courses.",
+        )
         if matcher_name == "rerank" and not selected_courses:
-            st.caption("Add courses above for the re-rank to have any effect.")
+            st.caption("Add courses for the re-rank to have any effect.")
+        elif matcher_name != "rerank" and selected_courses:
+            st.caption("Courses only affect the course re-rank method.")
 
     if st.button("Find matches", type="primary", key="find"):
         if not interests.strip():
@@ -154,7 +159,8 @@ def main() -> None:
             st.info(f"Only {len(results)} matching faculty are confirmed to take undergrads. "
                     "Turn off the filter to see everyone.")
         for rank, match in enumerate(results, 1):
-            render_card(rank, match, resources["faculty"][match.faculty_id], undergrad[match.faculty_id])
+            render_card(rank, match, resources["faculty"][match.faculty_id], undergrad[match.faculty_id],
+                        weak=is_weak_match(name, match.score))
 
     dates = static["dates"]
     st.divider()

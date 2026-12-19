@@ -21,6 +21,18 @@ BADGES = {
 }
 
 
+# Scores below these get a subtle "weaker match" note on the card. Display only: never used by the matchers
+# or the eval. Picked from the top-5 score distribution on the 15 benchmark profiles (see docs/matching.md):
+# embedding and re-rank scores there split into <= 0.344 (one vague profile) and >= 0.428, so 0.40 sits in
+# the gap. TF-IDF scores have no gap; 0.035 is roughly their 10th percentile.
+WEAK_MATCH_THRESHOLDS = {"embedding": 0.40, "rerank": 0.40, "tfidf": 0.035}
+
+
+def is_weak_match(matcher_name: str, score: float) -> bool:
+    threshold = WEAK_MATCH_THRESHOLDS.get(matcher_name)
+    return threshold is not None and score < threshold
+
+
 @dataclass(frozen=True)
 class UndergradStatus:
     value: str  # yes / no_undergrads_listed / no / unknown, after applying `verified`
