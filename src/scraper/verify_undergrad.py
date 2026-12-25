@@ -40,7 +40,7 @@ def set_value(entry: dict, value: str) -> None:
     if value not in VALUES:
         raise SystemExit(f"value must be one of {', '.join(VALUES)}")
     if value == "no" and not entry.get("evidence"):
-        raise SystemExit("refusing to mark 'no' without evidence (see CLAUDE.md)")
+        raise SystemExit("refusing to mark 'no' without evidence")
     entry["accepts_undergrads"] = value
     entry["verified"] = True
 
