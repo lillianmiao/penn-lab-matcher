@@ -3,7 +3,7 @@
 Usage:
     python -m src.scraper.undergrad [--faculty data/faculty.json] [--out data/undergrad_status.json] [--only ID ...]
 
-Rules (see CLAUDE.md):
+Rules:
   yes                   a group page lists current undergrads, or a page explicitly invites undergrads
   no_undergrads_listed  a group page was found but lists no current undergrads
   no                    a page explicitly says they don't take undergrads
